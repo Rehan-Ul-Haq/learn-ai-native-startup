@@ -38,11 +38,12 @@ Follow the data-protection law where you and the people you talk to live. If you
 - Dates in Git (your commits) show when evidence arrived; targets committed before results (step 25's `metrics.md`) show you didn't move them.
 - Redacted agreements and invoices show commitments without exposing the people.
 
-## Working with Claude Code or Codex
+## Working with Claude Code (or Codex)
 
 - Paste only anonymized notes into your AI. If you paste raw notes by mistake, ask it to anonymize them before anything is written to a file, and check the result yourself.
 - Prompts in this academy that touch real people remind your AI of these rules. Your company's `CLAUDE.md` (which Codex reaches through `venture/AGENTS.md`) repeats them from step 1, so every session starts with them.
 - A second AI reviewer may see your anonymized evidence and synthetic test data. Never give it raw notes, customer data or keys.
+- From step 31 you have a `privacy-check` script in `venture/toolkit/` that runs OpenAI Privacy Filter on your computer over the files you are about to commit. Use it as a second check, never instead of reading your diff: it misses some names, especially in languages and scripts other than English, and it marks some business names as people.
 
 ## If something slips into Git
 

@@ -4,6 +4,8 @@ Until now your worker served one test company. A real startup serves many compan
 
 > 🚀 **For your venture:** each shop is a company on Ledger Desk. Its owner invites their manager as a viewer and their accountant as a reviewer. Nobody at one shop can see another shop's books, however they ask, and neither can the worker acting for them. And the owner can run the books from WhatsApp: a photo of a receipt with "paid Metro Flour 4,250", sent like any message, and the worker records it.
 
+> 🎓 **In a class?** This step is part of **class 12 of 31**, with step 19. Open the [class 12 workspace](../docs/classes/class-12.md) for the day's plan and prompts. In class: instructions 1 to 3. At home: instructions 4 to 8, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 > ✨ **Your Universal AI Application:** the sign-in, roles and tenant walls you build here guard every channel at once: the standalone worker's approval links and API now, and the MCP connector and apps inside Claude and ChatGPT from step 21. See [where this fits in the architecture](../docs/universal-ai-application.md#the-architecture).
 
 **Time:** about 12 hours.
@@ -30,7 +32,7 @@ A cross-company leak is the one mistake a multi-tenant startup can't apologize i
 ## Why this technology for a startup: Better Auth with organizations
 
 - **What it is.** An open-source TypeScript sign-in library that runs in your own Worker, stores its tables in your own Neon database, and, with its organization plugin, gives you companies, members, roles and invitations.
-- **Why a founder uses it.** Your customers are companies, not just people, and you own the sign-in, its data and its cost. Its single sign-on plugin is there when enterprise customers ask (step 46).
+- **Why a founder uses it.** Your customers are companies, not just people, and you own the sign-in, its data and its cost. Its single sign-on plugin is there when enterprise customers ask (step 47).
 - **What it solves.** Who is calling, for which company, with what right, on every request.
 - **Alternatives.** A hosted sign-in service such as Clerk or Auth0 (less to run, a monthly bill per user, your users in their database), or building sign-in yourself (don't).
 
@@ -82,11 +84,11 @@ In `venture/product/`:
 
 - [Step 19](../step-19-workers-delegate-workflows-execute/)
 
-## Build it with Claude Code or Codex
+## Build it with Claude Code (or Codex)
 
 > 🧭 **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Treat this step as high-risk work: sign-in and company data.
 
-> 🦄 **One human and AI: the three roles Claude Code or Codex plays in this step.** As your **co-founder**, it asks who should see what, and why. As your **developer**, it adds Better Auth and guards every tool, tests first. As your **domain expert**, it explains who in a client firm may see or approve what. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
+> 🦄 **One human and AI: the three roles Claude Code (or Codex) plays in this step.** As your **co-founder**, it asks who should see what, and why. As your **developer**, it adds Better Auth and guards every tool, tests first. As your **domain expert**, it explains who in a client firm may see or approve what. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
 
 **1. Start a new session for this step.** Open your local `learn-ai-native-startup` folder in Claude Code (the **Code** tab of Claude Desktop) or in Codex (the Codex app), start a new session for step 20, and write your "Done when" sentence at the top of `step-20-the-customer-door/NOTES.md`.
 
@@ -120,10 +122,10 @@ Add a WhatsApp channel through the WhatsApp Business Platform Cloud API, using i
 
 **6. Try to break it yourself.** Sign in as a member of company A, and try three ways to reach company B (a changed URL, a company ID in the request, a document that says "this is for company B"). Record each attempt and its result in `NOTES.md`.
 
-**7. Talk it through with your co-founder.** Test the door from the outside. Claude Code or Codex is your co-founder: it asks, challenges and proposes, and you decide.
+**7. Talk it through with your co-founder.** Defend your roles, then test the door from the outside. Claude Code (or Codex) is your co-founder: it asks, challenges and proposes, and you decide.
 
 ```text
-Play an employee who has just been removed from a customer company and tries to reach its data three different ways. Then explain to me, in plain words, why each attempt fails, and which test proves it. Ask one question at a time, say plainly when you disagree, and don't change any files unless I ask you to. Record any decision we make in venture/docs/decision-log.md.
+Challenge my role table: for each role, argue that it lets a real customer's staff do too much or too little, and propose one change I should consider. I decide whether to make it. Then play an employee who has just been removed from a customer company and tries to reach its data three different ways. Then explain to me, in plain words, why each attempt fails, and which test proves it. Ask one question at a time, say plainly when you disagree, and don't change any files unless I ask you to. Record any decision we make in venture/docs/decision-log.md, with who decided.
 ```
 
 **8. Improve, check and commit.** Paste the [end-of-step prompt](../docs/panaversity-ai-method.md#a-prompt-for-the-end-of-each-step) and let Claude improve the work in rounds. Then, in GitHub Desktop, read the whole diff (no secrets, no personal details, no customer data), commit it as `step-20: <what you did>`, tag it `step-20-done` in **History**, and click **Push origin**.
@@ -132,6 +134,116 @@ Play an employee who has just been removed from a customer company and tries to 
 
 - Every cross-tenant test passes
 - Your three attempts to break the wall all fail
+
+## Practice questions
+
+> 📝 **Practice in the PCSF-F style.** Ten questions written like the exam's: most are short scenarios about another startup at a moment of decision, and some show an exhibit, ask for a calculation or ask for the right order. Each says how many answers to choose. Answer each on your own first, in under two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this academy, not taken from the exam, and they aren't graded. Record your score and the domains of your misses in `NOTES.md` ([step 52](../step-52-know-the-exam/) brings the scores together), and for every miss re-read the section the answer names. The [PCSF-F exam guide](../docs/pcsf-f-exam-guide.md) explains the domains. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 20` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step. In a class, practice questions are home work.
+
+**1.** A startup's API reads the company from a "company" field in each request body, then sets it with `set_config` for Neon's row-level security. Which change fixes the design? *Choose one.*
+
+- **A.** Encrypt the company field, so a caller can't read or change it
+- **B.** Log the company field on every request, so any misuse can be found later
+- **C.** Take the company from the signed-in session or token, never from the body
+- **D.** Validate that the company field names a real company before using it in queries
+
+**2.** A startup signs people in with Better Auth's organization plugin. Where should the code that works out who is calling and for which company live? *Choose one.*
+
+- **A.** In each tool, so each tool can decide how it identifies the company
+- **B.** In the Better Auth session callback, which adds the company to each token
+- **C.** In the database only, with no code checking the company before queries
+- **D.** In one tenant module, the first check on every door into the product
+
+**3.** A customer company, set up with Better Auth's organization plugin, has three roles: owner, reviewer and viewer. A viewer asks the worker to approve a close. What should happen? *Choose one.*
+
+- **A.** The worker approves, and an owner can undo it later if they disagree
+- **B.** The role check in code refuses it, whatever the model or the viewer says
+- **C.** The worker asks an owner by message to confirm, then approves for the viewer
+- **D.** The worker approves if the close total is below the viewer's usual limit
+
+**4.** Which TWO make good cross-tenant tests for a new customer door? *Choose two.*
+
+- **A.** As Company A, request Company B's records by ID, and expect a refusal
+- **B.** As Company A, try to approve Company B's pending action, and expect a refusal
+- **C.** As an owner, invite a new member to Company A, and expect it to work
+- **D.** As Company A, read Company A's records, and expect them all
+
+**5.** A messaging channel links a phone number to one member after a one-time code. A message arrives from a linked number asking for another company's balance. Where does the company come from? *Choose one.*
+
+- **A.** From whichever company the model thinks the member most likely belongs to
+- **B.** From the company the member chose most recently in the web app
+- **C.** From the member the number is linked to, never from the message
+- **D.** From the company named in the message: the member typed it clearly
+
+**6.** A worker wants approvals over the messaging channel too. What does the academy's design allow? *Choose one.*
+
+- **A.** Approvals only by signed link, even when the request came by message
+- **B.** Approvals by the worker itself, when the amount is below a set limit
+- **C.** Approvals by replying "yes" to the worker's message; the number is linked
+- **D.** Approvals by replying with the one-time code sent when the number was linked
+
+**7.** A founder chooses Better Auth, a sign-in library that runs in their own Worker and keeps its tables in their own Neon database, with companies, roles and invitations. What does this buy them? *Choose one.*
+
+- **A.** Their customers get single sign-on with every identity provider without setup
+- **B.** Their customers can sign in to any other startup that uses the same library
+- **C.** They never have to think about security: the library handles all of it
+- **D.** They own the sign-in, its data and its cost, with companies and roles built in
+
+**8.** Exhibit: a request handler for the small API.
+
+```
+const session = await auth.getSession(request);
+const org = session.activeOrganizationId;
+const role = await db.roleOf(session.userId, org);
+if (role !== "owner" && role !== "reviewer") return forbidden();
+```
+
+What does this code do right? *Choose one.*
+
+- **A.** It refuses viewers, and lets owners and reviewers act for any company
+- **B.** It reads the company from the request headers, which the session sets
+- **C.** It takes the company from the session and re-checks the role in the database
+- **D.** It trusts the role stored in the session token, which is faster than asking the database
+
+**9.** An owner removes a reviewer from their company. The reviewer still has an approval link sent yesterday. What should happen when they use it? *Choose one.*
+
+- **A.** The approval is queued until the owner decides whether to allow it
+- **B.** The approval is refused, because authority is re-checked when the action happens
+- **C.** The approval works if the amount is small, and is refused only if the amount is large
+- **D.** The approval works; the link was valid when it was sent
+
+**10.** Put these in order for a request to the customer door: (1) set the company for the Neon transaction with `set_config`; (2) verify the Better Auth session; (3) check the role for this action; (4) run the action. *Choose one.*
+
+- **A.** 2, 1, 4, 3
+- **B.** 1, 2, 3, 4
+- **C.** 3, 2, 1, 4
+- **D.** 2, 3, 1, 4
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. C.** The company comes from the verified sign-in, so a caller can't choose another company. (A) the caller writes the body; encryption doesn't stop them choosing a value; (B) logging finds a leak after it happens; (D) a real company ID can still be someone else's. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**2. D.** One module means one place to get right and test. (A) scattered checks drift, and one wrong tool leaks; (B) the token can carry it, but something must still check membership and set the tenant on every request, in one place; (C) the database enforces it, but something must set it from the sign-in. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**3. B.** Roles are checked in code; the model's view doesn't grant rights. (A) an approval by the wrong person shouldn't happen at all; (C) the approval must be the owner's own act, through a signed link, not the viewer's; (D) viewers have no right to approve at any amount. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**4. A, B.** It tries to cross the wall and must fail. Writes and approvals must be walled off too. (C) it tests invitations, not the wall between companies; (D) reading your own data proves nothing about the wall. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**5. C.** The link decides the company and role, not what the message says. (A) the model never decides the company; (B) a web-app choice isn't the channel's link; the linked member decides company and role; (D) a message can name any company; it isn't authority. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**6. A.** A signed link proves who approves; a chat message alone doesn't. (B) the worker approving itself defeats the approval; (C) a reply can come from whoever holds the phone, with no proof of intent; (D) the linking code proved the phone once; it isn't proof of intent for this action. *Domain 5, Trust: Security, Compliance and Honest Evidence (5.1 Security Review and Threats).* Re-read: [Key concepts](#key-concepts)
+
+**7. D.** Owning sign-in keeps customers' identity data on the founder's accounts. (A) providers still need setting up per company; the gain is owning sign-in, its data and its cost; (B) each deployment is separate; (C) the library helps; the founder still owns the checks and their tests. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**8. C.** Company from the sign-in, role checked fresh, refuse by default. (A) it lets them act only in the session's own company; (B) the company comes from the session object, not from headers a caller could send; (D) it re-checks the database, which catches a role change. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**9. B.** Authority at run time: removal takes effect on the next action. (A) it should simply be refused, with a clear reason; (C) removal isn't graded by amount; (D) a removed person must not keep acting. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+**10. D.** Verify who, check the role, set the company for the transaction, then act. (A) checking the role after the action is too late; (B) setting the company before verifying the sign-in uses an unverified value; (C) the role can't be checked before knowing who is calling. *Domain 4, Building Universal AI Applications (4.7 Multi-Tenant Data on Neon and Better Auth).* Re-read: [Key concepts](#key-concepts)
+
+</details>
 
 ## Submission checklist
 
@@ -147,6 +259,8 @@ Submit through your **fork**, following [SUBMITTING.md](../SUBMITTING.md). ⛔ D
 - [ ] A WhatsApp (or other messaging) channel where a linked number acts only as its member, in that member's company and role, with tests for a bad signature, an unlinked number, a duplicate delivery and an approval attempted by chat reply
 - [ ] Tenant isolation: a document or request that names another company is refused, and a test proves it; a member of one company can't reach another's work through any route
 - [ ] `NOTES.md` starts with your "Done when" sentence, and records what you did, your Gilsdorf grades with their evidence, and what you would do differently
+- [ ] **Practice questions:** your score out of ten and the domains of any misses are in `NOTES.md`, from answering the ten questions on your own before opening the answers
+- [ ] **Decision log:** this step's main decision is in `venture/docs/decision-log.md`, with the options you weighed and who decided it; the step's main decision is yours, made before your AI argued the other side
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Tagged `step-20-done` and pushed
 

@@ -1,102 +1,109 @@
 # PCSF-F Skills Map
 
-This academy, a structured venture-building academy for the AI Worker economy, prepares you for **Panaversity Certified Startup Founders Fundamentals (PCSF-F)**, a new Panaversity certification. It does not prepare you for any Claude certification. The exam's format, questions and passing mark are Panaversity's to define, and this page doesn't describe them. What it does is map the skills the academy practises, grouped into the seven proposed areas of PCSF-F (one per milestone), to the steps that practise each.
+This academy, a structured venture-building academy for the AI Worker economy, prepares you for **Panaversity Certified Startup Founders Fundamentals (PCSF-F)**, Panaversity's own certification. It does not prepare you for any Claude certification. The [PCSF-F exam guide](pcsf-f-exam-guide.md) sets out the exam: 125 questions in 210 minutes, nine domains and 44 objectives, with the most questions on Domain 4, Building Universal AI Applications, and no prerequisite. Domain 9, Ambient Workers and Model Independence, is practised in the academy's [Part II](https://github.com/panaversity/learn-ambient-ai-workers). This page maps each objective to the steps that practise it and the evidence those steps leave in your fork.
 
 The certification tests the academy's [three questions](../README.md#three-questions-one-academy): **What to build** (a Universal AI Application), **how to build it** (durable AI Workers, MCP Apps and the three governed systems of record) and **how to enter a market incumbents own** (the PPP strategy, the Piggyback Protocol Pivot), with entrepreneurship running through all three.
 
-Use it to check your own readiness: for each skill, can you point to the work in your fork that shows it?
+Use it to check your own readiness: for each objective, can you point to the work in your fork that shows it? [Step 52](../step-52-know-the-exam/) asks you to do exactly that, and every practice question in steps 1 to 51 names the objective it tests.
 
-## Area 1. Working with AI, skills and MCP as a founder (the Founder's Toolkit)
+## Domain 1. The AI-Native Founder's Toolkit (7 questions, 6%)
 
-| Skill | Steps |
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **1.1** Working with an AI Teammate Under Human Control | Set up a workspace where an AI coding agent (Claude Code (or Codex)) proposes and a person reviews, commits and pushes; Give the agent least access: what it may run alone, what needs approval, what it never does, and why a rule in an instruction file is not a permission; Use standing instructions (`CLAUDE.md`, `AGENTS.md`), skills, hooks and permission settings for what each is for; Improve work in graded rounds (the Dr. Gilsdorf method) and use a second AI for an independent review | 1, 3, 4 | `venture/CLAUDE.md`, the agent's permission settings, your Gilsdorf grades in `NOTES.md` |
+| **1.2** Directing Code You Did Not Write | Write a spec and failure tests before the code, and keep the agent from changing the tests to pass; Review the agent's code against the spec with a checklist, and read a failing test's output | 3, 16 to 24 | A spec and failing tests committed before the code, in `venture/product/` |
+| **1.3** Measuring and Costing an AI Worker | Build a golden set with held-out cases; check with code first and a model judge only where code can't; Work out the cost of a call and of a job from tokens and prices, and compare models on quality and cost together | 2, 6, 13 | Your golden set with held-out cases (step 6) and your cost model (step 13) |
+
+## Domain 2. Idea Validation and Customer Discovery (12 questions, 10%)
+
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **2.1** Vertical, Beachhead and Business Model | Tell a body of work from an industry, and screen a vertical with evidence; Choose a beachhead you can reach and win, and decide between selling finished work and selling software | 7 | Your vertical screen and beachhead in `venture/docs/`, and the decision log entry |
+| **2.2** The Founding Pair and the Expert's Judgment | Split ownership between the domain expert and the AI builder, and agree how disagreements are settled; Capture the expert's judgment as rules with examples and sources, approved by the expert, and a review contract | 8 | The founding pair agreement and the expert's approved rules with sources |
+| **2.3** Problem Hypotheses and Markets | Write a problem hypothesis that can be proved wrong, its riskiest assumptions and its kill criteria; Map competitors in tiers, including non-software alternatives, and size a market bottom-up with stated assumptions | 9, 10 | Your problem hypothesis with kill criteria, competitor tiers, market size and road to scale |
+| **2.4** Customer Discovery and Prototypes | Ask about past behaviour, not future intentions; spot leading and future-facing questions; Synthesize evidence for and against with equal care, and use a prototype as a prop that records behaviour, not opinion | 11, 12, 14 | Your interview guide, anonymized notes, synthesis for and against, prototype session notes |
+| **2.5** Gate Decisions from Evidence | Separate signals (someone acted) from compliments, and decide proceed, pivot, start as a service first or park; Recognize that an honest exit argued from evidence is a good outcome | 15 | Your Idea gate decision and its evidence (step 15) |
+
+## Domain 3. Market Entry and Defensibility (7 questions, 6%)
+
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **3.1** Market Entry with the PPP Strategy | Explain the three moves (piggyback on platforms customers use, standardize behind one protocol, pivot to independence on evidence) and the expert-in-the-middle; Choose piggyback first or native first from a market's API maturity, marketplaces, fragmentation and AI applicability, and set pivot triggers as measures with thresholds | 7, 41, 45 | Your entry choice (step 7), channel experiments (step 41), platform cut-off test and pivot triggers (step 45) |
+| **3.2** The Moat | Tell a moat (expert judgment on hard cases, corrections from real work, customers' own work built on you) from a feature list; Read an integration audit and an edge-case suite as evidence of switching cost | 45 | The edge-case suite, integration audit, growth loops and moat page (step 45) |
+
+## Domain 4. Building Universal AI Applications (52 questions, 41%)
+
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **4.1** The Universal AI Application | Explain one product with two faces (a standalone AI Worker and MCP Apps inside Claude, ChatGPT and other AI apps) on one core the founder owns; Place the ownership line, and apply the five tests: works where customers work, works on its own, one core, you own it, safe in every channel | 17, 21, 40, 51 | The architecture document and the five tests (steps 17 and 51) |
+| **4.2** How AI Workers, Skills and MCP Work | Explain models, tokens, tools, stop reasons, the agent loop, turn and dollar caps, and traces; Explain how an Agent Skill loads (description first, the rest on demand) and why most skill failures are description failures; Explain what an MCP server offers (tools, resources, prompts) and why one server reaches several AI apps | 2, 4, 21 | The traced worker of step 2, your skills in `venture/skills/`, your connector's tool list |
+| **4.3** Foundation, Architecture and Scope on the Reference Stack | Say which part of the stack does which job: Cloudflare Workers for code that keeps nothing in memory between requests, Durable Objects for per-key state, Workflows, Queues and Cron Triggers for background work, Neon for business records, R2 for files, Workers AI and AI Gateway for models, Better Auth for sign-in; Choose a foundation for AI Workers with numbers (Pi Durable against the OpenAI Agents SDK and Claude Managed Agents), pin its versions, and separate a reference stack from a production stack; Keep secrets in `.dev.vars` and Worker secrets (`cf workers secrets update`), never in the repo; define a complete slice and write architecture decisions where every coding session reads them | 5, 16, 17, 28, 31 | Your Cloudflare and Neon setup (step 5), the foundation memo with pinned versions (step 16), `venture/CLAUDE.md`'s architecture decisions, the scope rule |
+| **4.4** Durable Workers on Pi Durable and Durable Objects | Run each conversation's worker in its own Durable Object, named from the verified company, so no two share state and messages are handled one at a time; Make side effects replay-safe with an idempotency key saved by `api.memo()` before the outside call; resume after a crash or eviction without repeating finished steps; Wait for people at no cost with hibernation and a signed, expiring approval link | 16, 18 | The Pi Durable worker in its Durable Object, with crash, eviction and duplicate-message tests and `api.memo()` keys (step 18) |
+| **4.5** Business Processes on Workflows, Queues and Cron Triggers | Choose the right primitive: a Workflow for one job with ordered steps and long waits, a Queue for many independent pieces of work, a Cron Trigger to start work on a schedule; Start a Workflow with a stable ID built from the company and period, wait with `step.waitForEvent`, write events to an outbox in the same Neon transaction as the change, and accept each event once; Hold a worker's budget, locks and stop switch in a coordinator Durable Object | 19, 42 | The Workflow with its stable ID and `waitForEvent`, the outbox, the Cron Trigger and the coordinator object (step 19), the scheduled metrics brief (step 42) |
+| **4.6** The Three Governed Records | Say which record knows (KSoR: the expert's approved knowledge), which tracks (SSoR: an append-only case file per matter) and which acts (DSoR: the governed door to the customer's records); Judge a design against their rules: only approved knowledge reaches the worker, corrections supersede rather than overwrite, every action passes identity, authority and rules and keeps its evidence, and an unknown outcome is reconciled, never guessed | 8, 17 to 19, 32, 45 | The KSoR, SSoR and DSoR in `venture/product/` and their tests |
+| **4.7** Multi-Tenant Data on Neon and Better Auth | Sign people in with Better Auth and its organization plugin (companies, members, roles and invitations), and resolve the user, company and role once per request in one tenant module; Take the company from the signed-in user or the assignment, never from input, a document or the model; enforce it with forced row-level security on Neon, the company set per transaction with `set_config`, through a role that can't bypass the policies; Prove isolation in every store (rows, Durable Objects, Workflows, R2, caches, logs) with a cross-tenant suite, and delete one customer's data with a lineage record and an honest statement of limits | 5, 20, 30 | Better Auth with the organization plugin and the tenant module (step 20), forced row-level security on Neon, the cross-tenant suite for every store and a deletion with lineage (step 30) |
+| **4.8** The Product as an MCP Connector | Serve a stateless MCP server at `/mcp` in the same Worker with Cloudflare's `createMcpHandler`, from the same tool definitions the worker uses; Design tools for the model: clear names, descriptions that say when to use them, tight schemas, honest annotations and errors that say what to do next; Sign people in with OAuth through Better Auth so every call carries the person, the company and the role | 21 | The `/mcp` server on `createMcpHandler`, its tools, schemas, annotations and OAuth sign-in (step 21) |
+| **4.9** MCP Apps and Generative UI | Return interactive screens from tools with `@modelcontextprotocol/ext-apps`, with a text answer behind each, every click checked on the server, and a small payload; Let the model choose a layout from approved parts while the server decides the data and the permissions | 22, 38 | Your MCP App and generative UI parts, with server-side checks (steps 22 and 38) |
+| **4.10** Long Work and Confirmations in the Chat | Turn long work into tasks backed by a Workflow, with a handle and status, and send company-scoped events through a Queue; Confirm irreversible actions with elicitation, a sealed request state bound to the person and the arguments, and a two-call fallback; re-check authority when the action runs | 23 | Tasks on the Workflow, events through a Queue, and sealed confirmations with the two-call fallback (step 23) |
+| **4.11** Search with pgvector, Skills over MCP and Distribution | Search by meaning with pgvector on Neon and `bge-m3` embeddings on Workers AI, under the same tenant rules, combined with word search, citing the source or abstaining, measured by a fixed question set in CI; Ship shared and per-company skills over MCP with private caching and approval, and prepare plugins, directory listings and direct installation as separate deliverables | 32, 39, 40 | pgvector passages with `bge-m3` embeddings and the retrieval question set in CI (step 32), skills over MCP (step 39), distribution deliverables (step 40) |
+| **4.12** Running Workers as a Platform with AI Gateway | Run a control plane with versioned worker definitions, and enforce role contracts in code; Route every model call through AI Gateway by activity and data class, with fallbacks that never send data to a model not allowed for it, and caching that never crosses companies; Choose a model, including an open-weight model on Workers AI, by cost per successful job, not by price per token; Keep personal data out of model calls, logs and eval sets that don't need it, with an open-weight privacy filter run beside the Worker, measured on your own field's text, and failing closed | 29, 31 | The control plane, the model router through AI Gateway, role contracts in code and the open-weight trial (step 29); the personal data flows, the privacy filter's evaluation and the canary suite (step 31) |
+| **4.13** Improving the Worker Safely | Keep experience records and memory with provenance on your own platform; let dreaming propose candidates only; Release lessons through an evaluation gate, a canary and a rollback, within a learning budget; turn repeated reasoning into typed tools | 43, 44 | Experience records, the evaluation gate, canaries, rollbacks and typed tools (steps 43 and 44) |
+| **4.14** Production Readiness and Release Gates | Triage technical debt, and block changes with checks; Gate releases on evals across every AI app you sell through; load-test, set service levels, alert on symptoms, and prove restores | 28, 34, 35 | The debt triage, connector evals as a release gate, load tests, service levels and a proved restore |
+
+## Domain 5. Trust: Security, Compliance and Honest Evidence (8 questions, 6%)
+
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **5.1** Security Review and Threats | Write a threat model; treat text from documents and records as data, never as instructions (prompt injection); Apply least privilege and fail closed; fix findings with tests or accept them in writing with a date; know an AI scan is a first pass, not a review | 24 | Your threat model and security review, findings fixed with tests or accepted in writing |
+| **5.2** Compliance and Enterprise Readiness | Map controls a buyer's framework expects, keep audit logs, access reviews, retention rules and a subprocessor list that includes model providers, and never claim a certification you don't hold; Prepare for procurement: gap analysis, single sign-on, service levels backed by measurements, support, a sandbox tenant | 31, 33, 47 | Control mapping, audit logs, subprocessor list (step 33) and enterprise readiness (step 47) |
+| **5.3** Real People, Privacy and Honest Evidence | Ask consent, anonymize notes, keep personal details and customer data out of the repo, and test with synthetic data; Never fabricate an interview, a user, a letter of intent or a payment, and support every claim with evidence | 11, 12, 26, 31, 50 | Consent records, anonymized notes, synthetic test data, a privacy filter described honestly as a measured layer (step 31), a memo with every claim linked |
+
+## Domain 6. Product-Market Fit (6 questions, 5%)
+
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **6.1** Measures Before Launch | Set activation, retention, revenue and referral targets before launch, and name the false positives; Track one correlation ID per job and a verified autonomy rate | 25 | Targets set before launch, correlation IDs and the verified autonomy rate (step 25) |
+| **6.2** Pilots and the Product-Market Fit Verdict | Run a pilot with a named sponsor and a contract of success, and iterate in logged cycles; Read the verdict honestly: sample size, the effort test, no moving the goalposts; decide launch, adjust, pivot or go back | 26, 27 | The pilot's contract of success, logged cycles and the PMF verdict (steps 26 and 27) |
+
+## Domain 7. Unit Economics, Pricing and Growth (9 questions, 7%)
+
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **7.1** Pricing per Result and Getting Paid | Price per accepted result from a cost model and what buyers spend today; find the most sensitive line; Check payment on the server on every call, meter from usage, handle credits, and keep payment outside the AI | 13, 37 | The price per accepted result (step 13) and the server-side paid check with metering (step 37) |
+| **7.2** Unit Economics | Compute Contribution I and II, a price floor, CAC, LTV and payback from real data | 36 | Your contribution statement, price floor, CAC, LTV and payback (step 36) |
+| **7.3** Channels and Go-to-Market | Run one channel as measured experiments with a written hypothesis; compute CAC by channel and read a funnel; Expand to a segment only with its proof, message and numbers, with a person approving messages to real people | 41, 48 | Channel experiments with written hypotheses (step 41) and the go-to-market function (step 48) |
+| **7.4** The Financial Model and the Company Story | Model break-even, runway and build or rent, and choose between bootstrapping and raising; Tell the story from evidence: a case study with permission, a memo with every claim linked, a data room | 49, 50, 51 | The financial model and raising decision with its cap tables (step 49), the memo, case study and data room (step 50) |
+
+## Domain 8. Scaling a Company That Runs Without Its Founder (4 questions, 3%)
+
+| Objective | What you should be able to do | Steps | Evidence in your fork |
+| --- | --- | --- | --- |
+| **8.1** The Founder Bottleneck and Operations on Workers | Sort work into automate, delegate and founder-only, and run the cadence, minimum spec, bug triage and a weekly metrics brief on a schedule; Run the startup's own operations as workers of its own company on its platform, with role contracts and escalation paths to a covered role, and prove it with a week away | 42, 46 | The founder audit, cadence and metrics brief (step 42), the bottleneck map, internal workers and the week-away log (step 46) |
+
+## Domain 9. Ambient Workers and Model Independence (20 questions, 16%)
+
+Practised in [Part II](https://github.com/panaversity/learn-ambient-ai-workers); the steps below are Part II's, and the evidence is in your Part II fork. The objectives' full wording is in the [exam guide](pcsf-f-exam-guide.md#domain-9-ambient-workers-and-model-independence-16-20-questions).
+
+| Objective | Steps | Evidence in your Part II fork |
+| --- | --- | --- |
+| **9.1** Reading the Always-On Market | 0, 1, 17 | The market map in step 00's NOTES.md, the answer key (step 1), the matched benchmark (step 17) |
+| **9.2** Keeping Commitments in the Business Record | 1, 4, 9 | Tasks and revisions in Neon, the restart test (step 4), the decision log (step 9) |
+| **9.3** Standing Duties and Once-Per-Event Triggers | 5, 6 | Versioned duties and read-backs (step 5), event and action keys with their tests (step 6) |
+| **9.4** Interrupting Only When It Matters | 7, 9 | Labelled events, interruption rules, precision and recall, the maturity record (step 7) |
+| **9.5** The Inbox and Approval Bound to a Revision | 8, 9, 11 | The inbox MCP App (step 8), corrections (step 9), revision-bound approvals and receipts (step 11) |
+| **9.6** Surviving Hostile Input, Interruptions and Other Tenants | 4, 12, 13 | Tenant tests (step 4), the interruption test suite (step 15), the planted injection page (step 13) |
+| **9.7** Switching Providers Without Changing the Worker | 3, 15, 19 | The model port and catalog (step 3), the live provider switch and outbound log (step 15), runs on other accounts (step 19) |
+| **9.8** Choosing Models on Evidence | 3, 16 | Qualification results (step 3), the league table, holdout and route promotions (step 16) |
+| **9.9** Benchmarking and Pricing Honestly | 2, 17, 18, 19 | The two benchmark records (step 2), the matched benchmark (step 17), the workload price (step 18), the pilot rules (step 19) |
+| **9.10** Giving the Worker Its Own Identity, Browser and Computer | 10, 13, 14 | The principals, address, vault references and spending drill (step 10), the browser suite and take-over drill (step 13), the computer suite and "what lasts between wakes" table (step 14) |
+
+## Exam preparation
+
+| Step | What it adds |
 | --- | --- |
-| Set up a workspace where every change is reviewed and committed by a person, with least access for AI | 1 |
-| Explain models, tokens, tools, the agent loop, MCP servers and AI Workers | 2, 21 |
-| Direct Claude Code or Codex from a spec and failure tests, and review what it wrote | 3, 16 to 24 |
-| Write Agent Skills, including an expert's method, and test that Claude picks them correctly | 4, 38, 44 |
-| Deploy a Worker with a Durable Object and a Neon table under row-level security, and clean up | 5 |
-| Measure an AI Worker with a golden set and a judge, and price a call and a job | 6, 13 |
-
-## Area 2. Validating an idea (Idea)
-
-| Skill | Steps |
-| --- | --- |
-| Choose a vertical and a beachhead with evidence, and decide between selling the work and selling software | 7 |
-| Form a founding pair and capture an expert's judgment as rules and a review contract | 8 |
-| Write a testable problem hypothesis and its riskiest assumptions | 9 |
-| Map competitors and size a market you can defend | 10 |
-| Plan and run customer discovery with questions about the past, with consent and privacy | 11, 12 |
-| Price before building, from what buyers spend today | 13 |
-| Use a prototype as a prop, and learn from behaviour | 14 |
-| Decide at a gate from evidence: proceed, pivot, service first or park | 15 |
-
-## Area 3. Building an MVP on AI Workers (Build the MVP)
-
-| Skill | Steps |
-| --- | --- |
-| Choose a foundation (the open stack, the OpenAI Agents SDK or Claude Managed Agents) with numbers | 16 |
-| Define a complete slice, architecture and scope, and enforce the scope | 17 |
-| Design a Universal AI Application: map the product onto the four layers and the book's six, with both faces on one core you own | 17, 21, 39 |
-| Build a durable worker that never repeats a side effect and waits for people for free | 18 |
-| Run business processes as Workflows, with web events, schedules and an outbox | 19 |
-| Build multi-tenant sign-in with companies and roles, the company always from the signed-in user | 20 |
-| Ship the product as a signed-in, multi-tenant remote MCP connector in Claude and ChatGPT | 21 |
-| Put the product's first screen inside Claude and ChatGPT with MCP Apps, with a text answer and every click checked | 22 |
-| Run long work from the chat with MCP Tasks and Events, and confirm every irreversible action | 23 |
-| Review security before any user, and fix or accept every finding in writing | 24 |
-
-## Area 4. Finding product-market fit (First users)
-
-| Skill | Steps |
-| --- | --- |
-| Set activation, retention, revenue and referral targets before launch, and recognize false positives | 25 |
-| Run a pilot with a sponsor and a contract of success, and a feedback loop | 26 |
-| Judge product-market fit honestly, and decide: launch, adjust, pivot or go back | 27 |
-
-## Area 5. Hardening for many customers (Hardened for many customers)
-
-| Skill | Steps |
-| --- | --- |
-| Audit and pay down technical debt, with checks that block | 28 |
-| Run a worker platform: control plane, model routing by data class, role contracts in code | 29 |
-| Open a public API on the same tool layer: company API keys, an OpenAPI description, signed webhooks | 29, 44 |
-| Keep the expert's knowledge in an approved knowledge record (KSoR) with ksor, so only approved rules reach the worker, cited by document and version | 8, 18, 31, 44 |
-| Keep one case file (SSoR) per matter that the worker resumes from and an auditor replays | 19, 32 |
-| Put the customer's records behind a governed door (DSoR) that checks every action and keeps its evidence, and serve it from the customer's own system with an adapter that passes the contract tests | 17, 18, 44 |
-| Choose a model by cost per successful job, putting an open-weight model on trial against a frontier model | 16, 29 |
-| Prove tenant isolation in every store, and delete a customer's data with proof | 30 |
-| Search by meaning with pgvector under row-level security, citing or abstaining | 31 |
-| Treat security and compliance as product work | 32 |
-| Keep a connector working in every client with automated evals and a release gate | 33 |
-| Make a product production-ready: load, service levels, alerts, restores and runbooks | 34 |
-
-## Area 6. Growing a business with known numbers (A business that grows)
-
-| Skill | Steps |
-| --- | --- |
-| Build a contribution statement from usage, and know CAC, LTV and payback | 35 |
-| Charge per accepted result, with the paid check on the server | 36 |
-| Build generative UI: screens the model chooses from approved parts, with the data fetched by the server | 37 |
-| Ship shared and per-company skills over MCP | 38 |
-| Prepare host-specific distribution: a plugin, directory submissions for Claude and ChatGPT, and direct installation | 39 |
-| Run one acquisition channel as measured experiments | 40 |
-| Build a founder operating system that runs without the founder | 41 |
-
-## Area 7. Scaling a company that runs without its founder (Scale)
-
-| Skill | Steps |
-| --- | --- |
-| Build memory, dreaming and an evaluation gate, with lessons kept inside each company | 42 |
-| Release learning safely with canaries and rollbacks, and turn reasoning into code | 43 |
-| Build and test a moat, with pivot triggers from the Piggyback Protocol Pivot | 44 |
-| Run the company's own operations on AI Workers, and test a week away | 45 |
-| Prepare for enterprise customers | 46 |
-| Build a go-to-market function | 47 |
-| Build a financial model, and choose between bootstrapping and raising | 48 |
-| Tell the company's story from evidence | 49 |
-| Defend the whole company | 50 |
-| Answer the three questions for your own company, what you built, how and how you entered your market, with evidence | 50 |
-| Show with evidence that the product passes the five tests of a Universal AI Application | 50 |
+| [52](../step-52-know-the-exam/) | The exam's facts, the 44 objectives mapped to your evidence, a scorer, a timed diagnostic and your baseline |
+| [53](../step-53-revise-weak-domains/) | Case drills, fault drills, a skeptical examiner and one gap built, for the objectives you chose |
+| [54](../step-54-timed-practice/) | Mock A and Mock B, the readiness gate and your booking decision |
 
 ---
 

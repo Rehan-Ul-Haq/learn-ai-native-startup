@@ -46,30 +46,30 @@ Taught here beyond the playbook: choosing the foundation with numbers (step 16),
 | The playbook on | Practised in |
 | --- | --- |
 | Technical debt comes due | Step 28 |
-| Security and compliance as a product workstream | Step 32 |
-| A product that handles production workloads | Step 34 |
-| CAC, LTV and payback as numbers you know and can defend | Step 35 |
-| Growth that is repeatable and channel-driven; expanding before you're ready | Step 40 |
-| The founder becoming the bottleneck; systems that replace founder attention; product management processes | Step 41 |
-| Exit criteria | Step 41, the Launch gate |
+| Security and compliance as a product workstream | Step 33 |
+| A product that handles production workloads | Step 35 |
+| CAC, LTV and payback as numbers you know and can defend | Step 36 |
+| Growth that is repeatable and channel-driven; expanding before you're ready | Step 41 |
+| The founder becoming the bottleneck; systems that replace founder attention; product management processes | Step 42 |
+| Exit criteria | Step 42, the Launch gate |
 
-Taught here beyond the playbook: the worker platform and tenant walls from Part IV (steps 29 and 30), search by meaning (step 31), connector evals across clients (step 33), getting paid per accepted result (step 36), and generative UI, Skills over MCP, plugins and the directories (steps 37 to 39).
+Taught here beyond the playbook: the worker platform and tenant walls from Part IV (steps 29 and 30), personal data kept in its place with an open-weight privacy filter (step 31), search by meaning (step 32), connector evals across clients (step 34), getting paid per accepted result (step 37), and generative UI, Skills over MCP, plugins and the directories (steps 38 to 40).
 
 ## Stage 4: Scale
 
 | The playbook on | Practised in |
 | --- | --- |
-| Turning domain expertise and institutional knowledge into AI context; compounding user data; workflow lock-in | Steps 42 to 44 |
-| Delegating the operational layer; handing off day-to-day tasks | Step 45 |
-| Scaling technical operations into enterprise-grade infrastructure | Step 46 |
-| Building a real go-to-market function | Step 47 |
-| Exit criteria: the company keeps working without the founder in the loop; users would stay if a rival copied the product | Step 50, the Scale gate and Demo Day |
+| Turning domain expertise and institutional knowledge into AI context; compounding user data; workflow lock-in | Steps 43 to 45 |
+| Delegating the operational layer; handing off day-to-day tasks | Step 46 |
+| Scaling technical operations into enterprise-grade infrastructure | Step 47 |
+| Building a real go-to-market function | Step 48 |
+| Exit criteria: the company keeps working without the founder in the loop; users would stay if a rival copied the product | Step 51, the Scale gate and Demo Day |
 
-Taught here beyond the playbook: the self-improvement platform from Part IV (steps 42 and 43), the financial model and the First Reference Worker (step 48), and the company story (step 49).
+Taught here beyond the playbook: the self-improvement platform from Part IV (steps 43 and 44), the financial model and the First Reference Worker (step 49), and the company story (step 50).
 
 ## How the playbook's Claude advice is restated
 
-The playbook describes several Claude surfaces. This academy works in one setup throughout: **Claude Code or Codex** on your local fork, as your AI co-founder for discussion and building alike, one session per step, and GitHub Desktop for every commit ([How we work](../README.md#how-we-work-local-first-human-in-the-loop)). Where the playbook mentions Cowork, read it as part of Claude.
+The playbook describes several Claude surfaces. This academy works in one setup throughout: **Claude Code (or Codex)** on your local fork, as your AI co-founder for discussion and building alike, one session per step, and GitHub Desktop for every commit ([How we work](../README.md#how-we-work-local-first-human-in-the-loop)). Where the playbook mentions Cowork, read it as part of Claude.
 
 ---
 

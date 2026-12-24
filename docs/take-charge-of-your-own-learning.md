@@ -20,6 +20,7 @@ This page shows how to practise it in every step. It isn't extra reading: after 
 - [Before each step: set your own goal](#before-each-step-set-your-own-goal)
 - [During the step: make the AI teach you](#during-the-step-make-the-ai-teach-you)
 - [When you are stuck: find the answer yourself](#when-you-are-stuck-find-the-answer-yourself)
+- [When you need an expert and can't find one: interview AI](#when-you-need-an-expert-and-cant-find-one-interview-ai)
 - [After each step: reflect](#after-each-step-reflect)
 - [Signs you are drifting](#signs-you-are-drifting)
 
@@ -27,8 +28,8 @@ This page shows how to practise it in every step. It isn't extra reading: after 
 
 | A self-directed learner is | What you do in this academy |
 | --- | --- |
-| Responsible for their own learning | No one hands you a business plan or the code. You choose the venture, direct Claude Code or Codex as your co-founder, developer and domain expert, decide when the work is done, and commit it yourself. |
-| Curious | When a step leaves you with a question, you ask your co-founder (Claude Code or Codex), then check its answer against the book or the official docs. |
+| Responsible for their own learning | No one hands you a business plan or the code. You choose the venture, direct Claude Code (or Codex) as your co-founder, developer and domain expert, decide when the work is done, and commit it yourself. |
+| Curious | When a step leaves you with a question, you ask your co-founder (Claude Code (or Codex)), then check its answer against the book or the official docs. |
 | Reflective | You end every step with three lines in its `NOTES.md`: what you learned, what was hard and how you got past it, and what you will learn next on your own. |
 | Persevering | You improve your work in graded rounds until it passes, with the [Dr. Gilsdorf method](panaversity-ai-method.md). A failed test or check tells you what to learn next. It is not a verdict on you. |
 | Driven by passion and purpose | You keep in view where this leads: your own company, serving real customers, alone or as a founding pair. |
@@ -43,22 +44,35 @@ Hold yourself to one rule: **if you can't explain what you submit, you haven't l
 
 ## During the step: make the AI teach you
 
-The step's prompts ask your co-founder (Claude Code or Codex) to plan or explain before it makes big changes. Read those plans; they are lessons, not chatter. After each big change, and before you commit, paste this:
+The step's prompts ask your co-founder (Claude Code (or Codex)) to plan or explain before it makes big changes. Read those plans; they are lessons, not chatter. After each big change, and before you commit, paste this:
 
 ```text
 Explain what you just did and why, as if I have to defend it to a grader tomorrow. Point to the lines or files that matter most. Then ask me two questions, one at a time, to check that I understood, and tell me what I got wrong. Don't change any files.
 ```
 
-Follow one question of your own in every step: something the step didn't ask, that you are curious about. Ask your co-founder (Claude Code or Codex), then check the answer against the book or the official docs, because an AI can be confidently wrong.
+Follow one question of your own in every step: something the step didn't ask, that you are curious about. Ask your co-founder (Claude Code (or Codex)), then check the answer against the book or the official docs, because an AI can be confidently wrong.
 
 ## When you are stuck: find the answer yourself
 
 Being stuck is part of learning, not a sign you should stop. Work through these in order:
 
 1. **Read the error or the failed check slowly.** Most of them say exactly what is wrong.
-2. **Ask your co-founder (Claude Code or Codex) to explain it before it fixes it:** "Explain this failure in plain words and give me two possible causes. Don't fix it yet." Then decide together which cause to test first.
+2. **Ask your co-founder (Claude Code (or Codex)) to explain it before it fixes it:** "Explain this failure in plain words and give me two possible causes. Don't fix it yet." Then decide together which cause to test first.
 3. **Go back to the source.** Reread the step's **Learn first** pages and its official docs links.
 4. **Take a break, then try again.** If you are still stuck after a real effort, [create an issue](https://github.com/panaversity/learn-ai-native-startup/issues): name the step, say what you tried, and never paste a key or a token. Explaining what you tried often shows you the answer before anyone replies.
+
+## When you need an expert and can't find one: interview AI
+
+Some questions need someone who knows a field as a professional (an accountant, a lawyer, a clinic manager): how the work is done in your field, a tax rule, a data protection law. Ask a real professional first. If you can't find one, don't stop: interview your co-founder (Claude Code (or Codex)) as the domain expert. Frontier models already answer many professional questions about as well as most practitioners, and Anthropic's economists project that AI may become "plausibly beyond even the best human experts" in most cognitive work by the end of 2028 ([Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities), Anthropic, December 2026). Read that as a projection, not a promise. Expert answers are getting cheap; checking them is the skill.
+
+1. **Interview it.** Ask about real-looking cases, one question at a time, and ask where each answer comes from.
+2. **Check each key claim against a primary source:** the law or regulation, the regulator's guidance, the professional standard, or the official documentation. Another AI's answer, a blog or a forum post doesn't count.
+3. **Write it down honestly** in your notes: "AI expert, verified against [source]".
+4. **Get a person to sign anything high-stakes.** Before anyone relies on it for money, a filing, health, safety or someone's rights, a qualified person checks it. In client work, that is often the client's own professional. For your venture's rules, follow [the four rules in The One-Person Unicorn](one-person-unicorn.md#no-human-expert-yet-interview-ai-as-your-domain-expert).
+
+```text
+Play an experienced professional in [the field] and let me interview you about [my question]. Answer one point at a time, and give the exact primary source for each (the law or regulation and its section, the regulator's guidance, the professional standard, or the official documentation). Say plainly when something is your judgment rather than a source, or differs by country. Don't change any files.
+```
 
 ## After each step: reflect
 
@@ -74,7 +88,7 @@ Here is an example from step 3:
 > **Hard:** the AI changed one of my tests to make it pass. I caught it in the diff, restored the test and fixed the code instead.
 > **Next on my own:** learn how to test the awkward case my second customer raised.
 
-Write the lines yourself. If you get stuck, ask your co-founder (Claude Code or Codex) to help you think, not to write them for you:
+Write the lines yourself. If you get stuck, ask your co-founder (Claude Code (or Codex)) to help you think, not to write them for you:
 
 ```text
 I'm about to write my reflection for this step. Ask me three questions, one at a time, about what I learned, what was hard and what I want to learn next. Push back if my answers are vague. Don't write the reflection for me and don't change any files.

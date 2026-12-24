@@ -1,0 +1,250 @@
+# Step 36: Know Your Numbers
+
+The Launch stage asks whether your growth is repeatable with unit economics you know and can defend. In this step you build them from real data. You write a monthly contribution statement per worker and per customer from your usage rows, checked against the provider bills (Contribution I and II, as Part IV's Chapter 37 defines them). You build a sensitivity runner for the assumptions that move it most, find the biggest line (usually people's review time), set a price floor at 50 and 70 percent margins, and work out your customer acquisition cost, lifetime value and payback from your pilot and outreach records.
+
+> 🚀 **For your venture:** for each shop, last month's fee minus the model calls, runtime and accountant review minutes its close took. If the accountant's review is two-thirds of the cost, the next step to a better margin isn't a cheaper model, it's a worker that needs less review.
+
+> 🎓 **In a class?** This step is part of **class 22 of 31**, with step 37. Open the [class 22 workspace](../docs/classes/class-22.md) for the day's plan and prompts. In class: instructions 1 to 3. At home: instructions 4 to 6, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
+**Time:** about 8 hours.
+
+> ⏳ **Still waiting for a full month of usage?** Build and test everything else, run the statement on the days you have, add a `Waiting on time:` line to `NOTES.md`, tag the step and carry on. You can submit without waiting, and no marks are taken off for the missing month ([Steps that wait on time](../SUBMITTING.md#9-how-each-step-is-graded)). Never estimate the missing days.
+
+## Learn first
+
+- [Chapter 37. The Economics of Digital FTEs](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/overview/), sections [37.1 Contribution, not profit](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/contribution-not-profit/), [37.2 The worked example](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/the-worked-example/), [37.3 The biggest line is people](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/the-biggest-line-is-people/), [37.4 Pay for accepted work](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/pay-for-accepted-work/) and [37.8 Build the contribution report with Claude Code](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/build-the-contribution-report/).
+- [Lab 37: Run the books, set the price](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/lab/).
+- [*The Founder's Playbook*](https://claude.com/resources/guides/the-founders-playbook-building-an-ai-native-startup), the Launch stage's exit criteria: CAC, LTV and payback as numbers you know and can defend.
+
+## Why this step matters
+
+A worker that costs more than it earns is a hobby, not a business. Founders often find out which theirs is only when the money runs out. A monthly contribution statement from real usage, checked against the bills, tells you every month, per customer, whether you are building a business, and which line to work on.
+
+## Why this technology for a startup: a contribution statement from usage rows
+
+- **What it is.** A report, built by code from the usage rows of step 25, that subtracts each customer's direct costs (model calls, runtime, review time) from what they pay (Contribution I), then the costs of running the workers and the platform (Contribution II).
+- **Why a founder uses it.** It is the truth about your unit economics, per customer and per worker, every month.
+- **What it solves.** Prices set by hope; margins nobody measured; growth that loses more money with each customer.
+- **Alternatives.** A spreadsheet from the bills (no per-customer view), or accounting software alone (it sees costs, not jobs).
+
+## What you will learn
+
+- Build Contribution I and II per customer and per worker from usage rows
+- Reconcile them with the provider bills
+- Run sensitivity on review rate, model mix and context length
+- Find the biggest line and what would shrink it
+- Set a price floor at a target margin
+- Work out CAC, LTV and payback from your own records
+
+## What you will build
+
+In `venture/product/`:
+
+- `reports/contribution.ts`: a monthly contribution statement per customer and per worker from usage rows (revenue, model cost, runtime, review minutes at the reviewer's cost, Contribution I; then worker and platform costs, Contribution II), with tests, modelled on 37.8.
+- A reconciliation with the month's provider bills (Cloudflare, Neon, each model provider), explaining every difference over five percent.
+- `reports/sensitivity.ts`: what happens to contribution when the review rate, model mix or context length changes.
+
+In `venture/docs/`:
+
+- `unit-economics.md`: the statement for the last pilot month, the biggest line and what would shrink it, a price floor at 50 and 70 percent margins, and CAC, LTV and payback from your pilot and outreach records, each with how it was worked out and how sure you are (a small number of customers is said to be small).
+
+## Key concepts
+
+- **Contribution I**: A customer's revenue minus the direct costs of their jobs.
+- **Contribution II**: Contribution I minus the costs of running the workers and platform.
+- **Price floor**: The lowest price that still reaches a target margin.
+- **CAC**: Customer acquisition cost: what you spent to win each customer.
+- **LTV**: Lifetime value: the contribution you expect from a customer over the time they stay.
+- **Payback**: How many months of a customer's contribution it takes to recover their CAC.
+
+## Outline
+
+1. Contribution, not profit
+2. The statement from usage rows
+3. Checked against the bills
+4. The biggest line
+5. Sensitivity
+6. A price floor
+7. CAC, LTV and payback
+
+## Prerequisites
+
+- [Step 35](../step-35-production-ready/), with at least one month of pilot usage
+
+## Build it with Claude Code (or Codex)
+
+> 🧭 **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Every number in `unit-economics.md` comes from code or a bill, not from a guess.
+
+> 🦄 **One human and AI: the three roles Claude Code (or Codex) plays in this step.** As your **co-founder**, it challenges the line in your numbers you trust least. As your **developer**, it builds the statement and checks it against the bills. As your **domain expert**, it explains your field's busy seasons and how they change costs. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
+
+**1. Start a new session for this step.** Open your local `learn-ai-native-startup` folder in Claude Code (the **Code** tab of Claude Desktop) or in Codex (the Codex app), start a new session for step 36, and write your "Done when" sentence at the top of `step-36-know-your-numbers/NOTES.md`.
+
+```text
+You are my co-founder for this step. Read AGENTS.md, step-36-know-your-numbers/README.md, venture/CLAUDE.md, venture/product/CLAUDE.md and my NOTES.md from the previous step. Tell me in a few lines what this step asks of me and of you, what you need from me first, and which commands you will need my permission to run. Don't change any files yet.
+```
+
+**2. The statement.**
+
+```text
+Read book lessons 37.1 to 37.3 and 37.8, and Lab 37. Write venture/product/reports/contribution.ts, tests first, that builds a monthly contribution statement per customer and per worker from the usage table: revenue, model cost, runtime (with the step 31 privacy filter's Container as its own line), review minutes times the reviewer's hourly cost, Contribution I, then worker and platform costs and Contribution II. Run it on last month's production usage and show me the result, aggregated, with no customer names.
+```
+
+**3. Check it against the bills.** Download last month's bills from Cloudflare, Neon and each model provider. Don't commit them.
+
+```text
+Here are last month's bill totals by provider and service: [paste totals only]. Reconcile them with the contribution statement's costs and explain every difference over five percent. Fix the statement if it's wrong; tell me if the bill includes something the statement can't see.
+```
+
+**4. Sensitivity, the floor and the acquisition numbers.**
+
+```text
+Write reports/sensitivity.ts for review rate, model mix and context length, and run it. Then help me write venture/docs/unit-economics.md: the statement, the biggest line and what would shrink it, a price floor at 50 and 70 percent margins, and CAC, LTV and payback from my pilot and outreach records in venture/evidence/. Show each calculation, and say plainly how few customers it rests on.
+```
+
+**5. Talk it through with your co-founder.** Stress-test your numbers. Claude Code (or Codex) is your co-founder: it asks, challenges and proposes, and you decide.
+
+```text
+Be the investor reading our contribution statement. Ask me what drives CAC, LTV and payback, and which number I'm least sure of. Then show me how payback changes if that number is 30 percent worse, and ask me what I would do. Ask one question at a time, say plainly when you disagree, and don't change any files unless I ask you to. Record any decision we make in venture/docs/decision-log.md.
+```
+
+**6. Improve, check and commit.** Paste the [end-of-step prompt](../docs/panaversity-ai-method.md#a-prompt-for-the-end-of-each-step) and let Claude improve the work in rounds. Then, in GitHub Desktop, read the whole diff (no secrets, no personal details, no customer data), commit it as `step-36: <what you did>`, tag it `step-36-done` in **History**, and click **Push origin**.
+
+## Testing targets
+
+- The contribution report's tests pass, and it reconciles with the bills within five percent or explains why
+- CAC, LTV and payback each show their calculation
+
+## Practice questions
+
+> 📝 **Practice in the PCSF-F style.** Ten questions written like the exam's: most are short scenarios about another startup at a moment of decision, and some show an exhibit, ask for a calculation or ask for the right order. Each says how many answers to choose. Answer each on your own first, in under two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this academy, not taken from the exam, and they aren't graded. Record your score and the domains of your misses in `NOTES.md` ([step 52](../step-52-know-the-exam/) brings the scores together), and for every miss re-read the section the answer names. The [PCSF-F exam guide](../docs/pcsf-f-exam-guide.md) explains the domains. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 36` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step. In a class, practice questions are home work.
+
+**1.** A customer pays $1,200 a month. Their jobs cost $300 in model calls and runtime and $420 in review time. Platform costs for running the workers come to $80 for this customer. What are Contribution I and Contribution II? *Choose one.*
+
+- **A.** $400 and $480
+- **B.** $480 and $400
+- **C.** $780 and $700
+- **D.** $900 and $820
+
+**2.** A founder wants a price floor at a 60 percent margin. The direct cost per job is $4. What is the floor? *Choose one.*
+
+- **A.** $2.40
+- **B.** $6.40
+- **C.** $6.67
+- **D.** $10
+
+**3.** A startup spent $6,000 on outreach and won 4 customers. Each contributes $500 a month. What is the payback? *Choose one.*
+
+- **A.** 0.75 months
+- **B.** 1.5 months
+- **C.** 3 months
+- **D.** 12 months
+
+**4.** Which TWO should a contribution statement be checked against? *Choose two.*
+
+- **A.** The providers' actual bills
+- **B.** The founder's estimate from the cost model before launch
+- **C.** Industry averages for similar startups
+- **D.** The usage rows recorded per job
+
+**5.** A sensitivity runner shows review minutes move contribution most. What should the founder do? *Choose one.*
+
+- **A.** Switch models; model cost is what moves contribution the most here
+- **B.** Hire a second reviewer, so review runs in parallel and jobs finish sooner
+- **C.** Focus improvement on reducing review time without losing quality
+- **D.** Raise the price: review is a cost customers should pay for
+
+**6.** What is LTV? *Choose one.*
+
+- **A.** The total revenue a customer pays in their first year, before any costs are taken off
+- **B.** The contribution expected from a customer over the time they stay
+- **C.** The revenue expected over the whole time a customer stays
+- **D.** The number of years a customer is expected to stay
+
+**7.** Exhibit: monthly contribution per customer.
+
+| Customer | Revenue | Direct costs | Contribution I |
+| --- | --- | --- | --- |
+| A | $900 | $300 | $600 |
+| B | $400 | $520 | −$120 |
+| C | $700 | $350 | $350 |
+
+What should the founder look at first? *Choose one.*
+
+- **A.** Why customer B costs more than they pay, and what should change
+- **B.** The average contribution, which is positive across all customers
+- **C.** A price rise of the same amount for every customer at once
+- **D.** Customer A; they bring in the most revenue each month
+
+**8.** CAC for a startup is calculated from what? *Choose one.*
+
+- **A.** What it spends on servers and models, divided by its customers
+- **B.** What new customers pay in their first month, on average
+- **C.** What it spent to win customers, divided by customers won
+- **D.** What it spent to win customers, divided by all its customers to date
+
+**9.** Why does the academy build the numbers from real usage rather than the earlier cost model? *Choose one.*
+
+- **A.** Investors accept only measured numbers in a data room
+- **B.** The earlier model was built for the pitch, so it is retired once there are customers
+- **C.** Usage numbers come from the cloud provider's bill, which investors trust more
+- **D.** Measurements replace guesses, and they show where the model was wrong
+
+**10.** Put these in order: (1) set a price floor; (2) build the contribution statement from usage rows; (3) check it against the bills; (4) run the sensitivity runner. *Choose one.*
+
+- **A.** 2, 3, 4, 1
+- **B.** 1, 2, 3, 4
+- **C.** 2, 4, 1, 3
+- **D.** 4, 2, 3, 1
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. B.** Contribution I = $1,200 − $300 − $420 = $480; Contribution II = $480 − $80 = $400. (A) it swaps the two measures; (C) it leaves model and runtime costs out of Contribution I; (D) it leaves review time out of Contribution I. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**2. D.** Price × (1 − 0.6) = $4, so price = $4 / 0.4 = $10. (A) it takes 60 percent of the cost; (B) it adds 60 percent of the cost, which is a markup, not a margin; (C) it divides by 0.6 instead of 0.4. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**3. C.** CAC is $1,500; $1,500 / $500 = 3 months. (A) it divides $1,500 by $2,000, all four customers' contribution; (B) it halves CAC without reason; (D) it divides the whole $6,000 by one customer's contribution. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**4. A, D.** Measured costs must reconcile with the bills. The statement is built from usage rows. (B) the estimate is what the measurement replaces; (C) averages aren't this company's costs. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**5. C.** The biggest line is where improvement pays most. (A) the runner said review, not model cost; (B) a second reviewer adds cost; the lever is fewer minutes per job; (D) a rise needs evidence buyers will pay; review minutes are the lever the founder controls. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**6. B.** Lifetime value uses contribution, not revenue. (A) revenue overstates value; (C) lifetime value uses contribution; revenue overstates it; (D) that is lifetime, not lifetime value. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**7. A.** A negative contribution needs a decision. (B) an average hides a loss-making customer; (C) a flat rise ignores why B in particular loses money; (D) revenue isn't the problem; B loses money. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**8. C.** Outreach, ads and sales time over new customers. (A) that is an operating cost per customer, not acquisition; (B) that is revenue, not acquisition cost; (D) dividing by every customer, not those won with that spend, makes CAC look too low. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**9. D.** Real data makes the numbers defensible. (A) investors may ask, but the reason is that measurements replace guesses; (B) it isn't retired for that reason; measurements show where it was wrong; (C) the point is replacing guesses with measurements, whatever the source. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+**10. A.** Build, reconcile, find the sensitive lines, then set the floor. (B) a floor set before the numbers is a guess; (C) reconciling last risks building on wrong numbers; (D) sensitivity needs the statement first. *Domain 7, Unit Economics, Pricing and Growth (7.2 Unit Economics).* Re-read: [Key concepts](#key-concepts)
+
+</details>
+
+## Submission checklist
+
+Submit through your **fork**, following [SUBMITTING.md](../SUBMITTING.md). ⛔ Do not open a pull request to the academy repo.
+
+- [ ] Your fork is synced with the academy repo
+- [ ] This step's work is committed in `venture/`, with your notes in `step-36-know-your-numbers/NOTES.md`
+- [ ] No secrets, no real person's personal details and no customer data are committed
+- [ ] A monthly contribution statement per customer and per worker, built by tested code from usage rows
+- [ ] Reconciled with the provider bills, with differences over five percent explained (bills themselves not committed)
+- [ ] `unit-economics.md` names the biggest line, a price floor at 50 and 70 percent margins, and CAC, LTV and payback with their calculations
+- [ ] Tenant isolation: per-customer figures are computed under each company's row-level security or by a service identity that is audited, and committed reports are aggregated with no customer names
+- [ ] `NOTES.md` starts with your "Done when" sentence, and records what you did, your Gilsdorf grades with their evidence, and what you would do differently
+- [ ] **Practice questions:** your score out of ten and the domains of any misses are in `NOTES.md`, from answering the ten questions on your own before opening the answers
+- [ ] **Decision log:** this step's main decision is in `venture/docs/decision-log.md`, with the options you weighed and who decided it; the step's main decision is yours, made before your AI argued the other side
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Tagged `step-36-done` and pushed
+
+## References
+
+- [Chapter 37](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/overview/)
+- [Lab 37](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/lab/)
+
+---
+
+← [Step 35: Production Ready](../step-35-production-ready/) · [Roadmap](../README.md#roadmap) · [Step 37: Get Paid](../step-37-get-paid/) →

@@ -1,6 +1,6 @@
 # The Domain Switch Fork
 
-You finished the academy on the default venture, **Ledger Desk**. You now have a working Universal AI Application, built and defended step by step: an AI Worker that does real work, an MCP connector and apps inside Claude and ChatGPT, the three governed records, the tenant walls, the evals, billing and the PPP strategy. The **Domain Switch Fork** is how you turn that into **your own company**: you make a second copy of your finished work, and with Claude Code or Codex you rewrite it from bookkeeping to the domain you want to build in, or to the client problem you were brought in to solve.
+You finished the whole worked example on the default venture, **Ledger Desk**: all four parts of the Academy, or Part I if you stop there. You now have a working Universal AI Application, built and defended step by step: an AI Worker that does real work, an MCP connector and apps inside Claude and ChatGPT, the three governed records, the tenant walls, the evals, billing and the PPP strategy. The **Domain Switch Fork** is how you turn that into **your own company**: you make a second copy of your finished work, and with Claude Code (or Codex) you rewrite it from bookkeeping to the domain you want to build in, or to the client problem you were brought in to solve.
 
 This is the second half of the academy's **structured way of starting your own AI-native startup**: first learn the whole company on a guided example, then switch it to your own market and follow the same stages, gates and checks a second time, on your own venture. You don't start from a blank page; you start from a working company you built and understand.
 
@@ -15,14 +15,14 @@ It works because most of what you built doesn't know it is about accounting. The
 - **A Forward Deployed Engineer** who has a client problem to solve. Choose the [type of problem](#types-of-problem-you-can-solve) below that fits it, and rewrite Ledger Desk for that client's work, with the differences in [If you are an FDE](#if-you-are-an-fde-solving-one-clients-problem).
 - **A founder who started with their own idea** and wants a second venture later. The same steps apply, starting from your own finished fork.
 
-The Domain Switch Fork comes **after step 50**. It isn't one of the 50 graded steps, and you don't need it for PCSF-F. It is where the academy ends and your company begins.
+The Domain Switch Fork comes **after the whole worked example**: these 51 steps, then [Part II](https://github.com/panaversity/learn-ambient-ai-workers), [Part III](https://github.com/panaversity/learn-composable-ai-workers) and [Part IV](https://github.com/panaversity/learn-physical-ai) on Ledger Desk. If you stop at Part I, it comes after step 51. It isn't one of the 51 graded steps, and you don't need it for PCSF-F. It is where the academy ends and your company begins.
 
 ## Before you switch
 
 1. **Decide what happens to Ledger Desk's customers.** If your Ledger Desk pilots or customers are real, they rely on you. Keep running Ledger Desk, hand it over, or close it properly: tell them in writing, give them their data, and delete it with your deletion script and its lineage record (step 30). Their data **never** moves to the new venture.
-2. **Tag where you start.** Your first fork must be tagged `step-50-done`. The switch fork starts from that tag, so your graded work stays exactly as the grader saw it.
-3. **Choose the domain or the problem** with step 7's eight tests and the PPP strategy's four market questions ([The PPP Strategy](piggyback-protocol-pivot.md#choosing-a-market-for-ppp)). Write down why, in a paragraph you could read to an investor.
-4. **Find the expert.** A new field needs a new professional who knows the work and will approve the rules your worker follows (step 8). Claude Code or Codex can teach you the field while you look, but its knowledge is a draft until that person signs.
+2. **Tag where you start.** Your first fork must be tagged `step-51-done`. The switch fork starts from that tag, so your graded work stays exactly as the grader saw it.
+3. **Choose the domain or the problem** with step 7's eight tests and the PPP strategy's four market questions ([The PPP Strategy](piggyback-protocol-pivot.md#choosing-a-market-for-ppp)). Write down why, in a paragraph you could read to an investor. Read [Finding your Domain Switch Fork](finding-your-domain-switch-fork.md) before you choose: its Domain Discovery Framework walks you through the choice, with an anchored scoring rubric, a customer evidence ladder, a worksheet and a worked example.
+4. **Find the expert.** A new field needs a new professional who knows the work and will approve the rules your worker follows (step 8). Claude Code (or Codex) can teach you the field while you look, but its knowledge is a draft until that person signs.
 
 ## Make the second copy
 
@@ -48,9 +48,9 @@ For the private copy:
    You run these yourself: as everywhere in the academy, Claude Code and Codex never push.
    </details>
 
-3. Clone the new repository in GitHub Desktop, open it in Claude Code or Codex, and start a new session.
+3. Clone the new repository in GitHub Desktop, open it in Claude Code (or Codex), and start a new session.
 4. Use **new accounts and resources** for the new venture: a new Neon project, new Worker names (`<venture>-staging`, `<venture>-prod`), new secrets, a new model workspace with its own spending limit, and a new WhatsApp number if you use one. Nothing points at Ledger Desk's production.
-5. **Don't sync it with the academy or with your first fork.** Once you rewrite it for a new domain, syncing would bring back Ledger Desk files and cause conflicts on almost every one. The switch fork is a standalone repository: your company's own. When the academy publishes an update you want, such as a new security rule, read it on GitHub and ask Claude Code or Codex to apply the idea to your code.
+5. **Don't sync it with the academy or with your first fork.** Once you rewrite it for a new domain, syncing would bring back Ledger Desk files and cause conflicts on almost every one. The switch fork is a standalone repository: your company's own. When the academy publishes an update you want, such as a new security rule, read it on GitHub and ask Claude Code (or Codex) to apply the idea to your code.
 
 Tag each finished switch stage `switch-NN-done` (`switch-01-done` and so on, with the stage numbers below), so your history shows the rewrite step by step.
 
@@ -58,15 +58,15 @@ Tag each finished switch stage `switch-NN-done` (`switch-01-done` and so on, wit
 
 | | What it covers | Steps where you built it | In the switch |
 | --- | --- | --- | --- |
-| **Keep** | Your skills from the Founder's Toolkit; the foundation and stack; the Workflow, schedule and outbox machinery; the customer door (sign-in, roles, tenant module, signed approval links, the WhatsApp channel); the MCP server and the app framework; long work in the chat; the platform, tenant walls and deletion; the search machinery; the security review and compliance process; releases across clients; production readiness; billing; the learning machinery (with Ledger Desk's lessons removed); plugins and directories; the founder operating system; typed tools and releases; enterprise readiness | 1 to 6, 16, 19 to 21, 23, 24, 28 to 34, 36, 38, 39, 41 to 43, 45, 46 | Reused as they are. Their tests (cross-tenant, door, no blind retry, release gate) **must keep passing at every switch stage**. Change a domain-neutral file only when the new work needs it, and say why in the decision log |
-| **Rewrite with AI** | The company's instructions and architecture scope; the worker's domain tools (Ledger Desk's `record_expense` and `ask_books` become your domain's tools, with the same shape: tell it, ask it); the business process each Workflow runs (the monthly close becomes your domain's process); the DSoR adapters to the new field's systems; the domain's Agent Skills; the documents search reads; the screens and generative UI parts; the golden sets' structure; the plans and prices in billing; the numbers, the channel, the moat and PPP route; go-to-market, the financial model and the company story | 4, 17 to 19, 21, 22, 25, 31, 35 to 37, 40, 44, 47 to 49 | Claude Code or Codex rewrites them from your switch plan, layer by layer, with tests first |
-| **Redo with real people** | The vertical decision and its evidence; the expert and the founding pair; customer discovery, interviews and pricing; the Idea gate; the KSoR's approved rules; the golden sets' real cases, labelled by the expert; the first users, the pilot and the PMF verdict; the Demo Day | 7 to 15, 25 (cases), 26, 27, 50, and the rules in steps 8 and 42 | Done again, for real, in the new domain. AI may help you prepare and analyse, never stand in |
+| **Keep** | Your skills from the Founder's Toolkit; the foundation and stack; the Workflow, schedule and outbox machinery; the customer door (sign-in, roles, tenant module, signed approval links, the WhatsApp channel); the MCP server and the app framework; long work in the chat; the platform, tenant walls and deletion; the search machinery; the security review and compliance process; releases across clients; production readiness; billing; the learning machinery (with Ledger Desk's lessons removed); plugins and directories; the founder operating system; typed tools and releases; enterprise readiness | 1 to 6, 16, 19 to 21, 23, 24, 28 to 35, 37, 39, 40, 42 to 44, 46, 47 | Reused as they are. Their tests (cross-tenant, door, no blind retry, release gate) **must keep passing at every switch stage**. Change a domain-neutral file only when the new work needs it, and say why in the decision log |
+| **Rewrite with AI** | The company's instructions and architecture scope; the worker's domain tools (Ledger Desk's `record_expense` and `ask_books` become your domain's tools, with the same shape: tell it, ask it); the business process each Workflow runs (the monthly close becomes your domain's process); the DSoR adapters to the new field's systems; the domain's Agent Skills; the documents search reads; the screens and generative UI parts; the golden sets' structure; the plans and prices in billing; the numbers, the channel, the moat and PPP route; go-to-market, the financial model and the company story | 4, 17 to 19, 21, 22, 25, 32, 36 to 38, 41, 45, 48 to 50 | Claude Code (or Codex) rewrites them from your switch plan, layer by layer, with tests first |
+| **Redo with real people** | The vertical decision and its evidence; the expert and the founding pair; customer discovery, interviews and pricing; the Idea gate; the KSoR's approved rules; the golden sets' real cases, labelled by the expert; the first users, the pilot and the PMF verdict; the Demo Day | 7 to 15, 25 (cases), 26, 27, 50, and the rules in steps 8 and 43 | Done again, for real, in the new domain. AI may help you prepare and analyse, never stand in |
 
-Ledger Desk's accounting rules, its learned lessons (step 42) and its golden cases are **removed** from the switch fork, not edited: an accountant's approval doesn't approve a clinic's rules. Your old evidence stays in your first fork, where the grader can still see it. The step folders' `NOTES.md` files come across as history; leave them as they are, and keep each switch stage's notes in `venture/docs/switch-notes/`.
+Ledger Desk's accounting rules, its learned lessons (step 43) and its golden cases are **removed** from the switch fork, not edited: an accountant's approval doesn't approve a clinic's rules. Your old evidence stays in your first fork, where the grader can still see it. The step folders' `NOTES.md` files come across as history; leave them as they are, and keep each switch stage's notes in `venture/docs/switch-notes/`.
 
 ## The switch, stage by stage
 
-The numbers in the table above are where you built each part; the stages below are the order you switch them in. Each stage is a session in Claude Code or Codex, ending with tests run, a review in GitHub Desktop, a commit and a `switch-NN-done` tag. You commit; it never does.
+The numbers in the table above are where you built each part; the stages below are the order you switch them in. Each stage is a session in Claude Code (or Codex), ending with tests run, a review in GitHub Desktop, a commit and a `switch-NN-done` tag. You commit; it never does.
 
 **1. Plan the switch.**
 
@@ -86,11 +86,11 @@ Read venture/docs/domain-switch-plan.md, the Idea gate in venture/docs/, and the
 
 **5. The expert approves the rules.** Your new expert reviews the KSoR drafts and approves them in the governed way of step 8, with their role as the only approval authority. The worker reads approved rules only.
 
-**6. Rewrite the screens and the conversation.** Rewrite the MCP tools and screens (steps 21, 22 and 37) for the new work, including the conversational tools: how a customer tells the worker something, and asks it something, in the new field. Load the new field's documents into search (step 31) and re-run its retrieval questions. Re-run the accessibility checks.
+**6. Rewrite the screens and the conversation.** Rewrite the MCP tools and screens (steps 21, 22 and 38) for the new work, including the conversational tools: how a customer tells the worker something, and asks it something, in the new field. Load the new field's documents into search (step 32) and re-run its retrieval questions. Re-run the accessibility checks.
 
-**7. Measure before anyone uses it.** Build new golden sets from real or properly anonymized cases of the new work, labelled by your expert, and run the release gate (steps 25 and 33). Re-run the security review for the new domain's risks (step 24), and the compliance pack for its rules (step 32), especially any data the new field treats as sensitive, such as health, legal or employee records.
+**7. Measure before anyone uses it.** Build new golden sets from real or properly anonymized cases of the new work, labelled by your expert, and run the release gate (steps 25 and 34). Re-run the security review for the new domain's risks (step 24), and the compliance pack for its rules (step 33), especially any data the new field treats as sensitive, such as health, legal or employee records.
 
-**8. Pilot, launch and scale again.** Follow steps 26 and 27 for a real pilot and the PMF verdict (with each pilot customer's records brought in through the door, as step 26 describes), then the new plans and prices in billing (step 36), steps 35, 40, 44 and 47 to 49 for the numbers, the channel, the moat and PPP route, and the company story. Present it as your own Demo Day (step 50).
+**8. Pilot, launch and scale again.** Follow steps 26 and 27 for a real pilot and the PMF verdict (with each pilot customer's records brought in through the door, as step 26 describes), then the new plans and prices in billing (step 37), steps 36, 41, 45 and 48 to 50 for the numbers, the channel, the moat and PPP route, and the company story. Present it as your own Demo Day (step 51).
 
 How long it takes depends mostly on how fast you can talk to people in the new field. The code moves fast, because most of it is kept; the evidence moves at the speed of real conversations and a real pilot.
 
@@ -101,7 +101,7 @@ A founder switches to a market; an FDE switches to one client. The stages are th
 - **Stage 3 is discovery inside the client.** Your interviews are with the client's people who do the work and the people who own the result, not with a market. Instead of pricing for a market, agree a **contract of success** with the client: the result, how it is measured, and who signs it off (steps 26 and 27). The Idea gate becomes a go or no-go with the client's sponsor.
 - **The expert is the client's.** Their professional approves the rules (stage 5), under the client's own policies.
 - **The client's data stays in the client's systems and accounts.** Deploy into the client's cloud and database accounts if their rules require it, connect to their systems through adapters with their own credentials, and never copy their records, documents or messages into your repository or your own accounts. Golden cases are built with the client, anonymized, or kept in the client's environment.
-- **Stage 8 is the handover.** Run the pilot as the engagement, then hand over something that runs without you: the runbook, the release gate and the operating model (steps 34, 41 and 45). Billing, the channel and the company story apply only if you turn the solution into a product.
+- **Stage 8 is the handover.** Run the pilot as the engagement, then hand over something that runs without you: the runbook, the release gate and the operating model (steps 35, 42 and 46). Billing, the channel and the company story apply only if you turn the solution into a product.
 - **Ask before you reuse.** Who owns the code you write for a client is a contract question. Agree it in writing before you start, and keep any client's confidential details out of anything you reuse.
 
 ## Domains you can choose
@@ -249,29 +249,29 @@ An FDE usually meets a problem before a domain: "our invoices never match", "we 
 | **A process with steps, waits and deadlines** | Runs the process, waits for people, never pays twice | The monthly close as a workflow (step 19) |
 | **Approvals and authority** | Prepares the action, gets the right person's approval, acts once, keeps the evidence | Signed approval links and the governed door (steps 18 and 20) |
 | **Chasing and follow-up** | Reminds the right person at the right time until it is done | Scheduled reminders and the WhatsApp channel (steps 19 and 20) |
-| **Checking work against rules** | Applies the expert's approved rules and escalates what they don't cover | The KSoR and the edge-case suite (steps 8, 42 and 44) |
-| **Working inside the client's existing systems** | Does the work in the system the client already runs, through one contract | The DSoR port and its QuickBooks or Xero adapter (steps 17, 18 and 44) |
-| **Reports and dashboards on demand** | Builds the view a person asks for, from approved parts | Generative UI (step 37) |
-| **A worker that improves** | Learns from corrections, with the expert approving what becomes shared | The worker that learns (step 42) |
+| **Checking work against rules** | Applies the expert's approved rules and escalates what they don't cover | The KSoR and the edge-case suite (steps 8, 43 and 45) |
+| **Working inside the client's existing systems** | Does the work in the system the client already runs, through one contract | The DSoR port and its QuickBooks or Xero adapter (steps 17, 18 and 45) |
+| **Reports and dashboards on demand** | Builds the view a person asks for, from approved parts | Generative UI (step 38) |
+| **A worker that improves** | Learns from corrections, with the expert approving what becomes shared | The worker that learns (step 43) |
 | **Moving and cleaning data** | Brings records from an old system or spreadsheets into a new one, checks them and reports what it couldn't bring | Importing a shop's records through the door (step 26) |
-| **Keeping two systems in step** | Keeps the same facts consistent between systems, with one of them as the source of truth | The DSoR adapters and the mirror rule (steps 18 and 44) |
+| **Keeping two systems in step** | Keeps the same facts consistent between systems, with one of them as the source of truth | The DSoR adapters and the mirror rule (steps 18 and 45) |
 | **Scheduling and coordination** | Finds times that work, books them, and rebooks when plans change | Workflows that wait for people, and reminders (steps 19 and 20) |
 | **Deadlines and renewals** | Knows every date that matters, and starts the work early enough | Schedules that start each company's close (step 19) |
 | **Watching for exceptions** | Notices what is late, missing or unusual, and puts it in front of the right person | Exceptions and open questions in the close (steps 19 and 21) |
 | **Drafting for approval** | Prepares a letter, quote, reply or report for a person to approve and send | Reports prepared for the accountant's sign-off (steps 19 and 20) |
 | **Onboarding a new customer, employee or supplier** | Runs the checklist, collects documents, sets up accounts, checks it is complete | Onboarding a new company (step 26) |
-| **Searching a body of documents** | Finds the passage that answers a question, cites it, or says it can't | Search by meaning that cites or abstains (step 31) |
+| **Searching a body of documents** | Finds the passage that answers a question, cites it, or says it can't | Search by meaning that cites or abstains (step 32) |
 | **Disputes and claims with evidence** | Builds the file for a dispute or claim from the records, with the origin of every fact | Case files and the door's evidence (steps 18 and 19) |
 | **Capturing an expert's know-how** | Turns how an expert works into written rules the expert approves, so others can follow them | Drafts the expert approves in the KSoR (step 8) |
-| **Checking people's or AI's work** | Samples finished work, checks it against the rules, and reports quality over time | Golden sets, evals and the release gate (steps 25 and 33) |
-| **Plans, forecasts and what-ifs** | Answers "what happens if" from the client's own numbers, computed in code, with its assumptions shown | Typed queries computed in code (step 21) and the financial model (step 48) |
-| **Comparing options** | Puts quotes, suppliers or plans side by side on the facts that matter, for a person to choose | Generative UI from approved parts (step 37) |
+| **Checking people's or AI's work** | Samples finished work, checks it against the rules, and reports quality over time | Golden sets, evals and the release gate (steps 25 and 34) |
+| **Plans, forecasts and what-ifs** | Answers "what happens if" from the client's own numbers, computed in code, with its assumptions shown | Typed queries computed in code (step 21) and the financial model (step 49) |
+| **Comparing options** | Puts quotes, suppliers or plans side by side on the facts that matter, for a person to choose | Generative UI from approved parts (step 38) |
 
 Write the client's problem as one of these types, or a combination, in stage 1's switch plan. The type tells you which of the worker's tools, workflows and screens you rewrite, and which Ledger Desk tests show the pattern still works.
 
 ## Submitting it
 
-The Domain Switch Fork isn't part of the 50-step grade. If your cohort reviews switch forks, submit the new repository's URL through the submission form with the grader account added as a collaborator, and keep the `switch-NN-done` tags and a `NOTES.md` for each stage at `venture/docs/switch-notes/`. The privacy rules don't change: no secrets, no real person's details and no customer's data in the repository, and a client's data never leaves the client's systems.
+The Domain Switch Fork isn't part of the 51-step grade. If your cohort reviews switch forks, submit the new repository's URL through the submission form with the grader account added as a collaborator, and keep the `switch-NN-done` tags and a `NOTES.md` for each stage at `venture/docs/switch-notes/`. The privacy rules don't change: no secrets, no real person's details and no customer's data in the repository, and a client's data never leaves the client's systems.
 
 ---
 

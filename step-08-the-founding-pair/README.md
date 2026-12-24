@@ -4,6 +4,8 @@ An AI-native company needs two kinds of knowledge: someone who knows the work as
 
 > 🚀 **For your venture:** a bookkeeping firm is only as good as the accountant who signs its months. For Ledger Desk, the expert owns the rules (what counts as a business expense, when a month is closed) and signs the review contract; the builder owns the stack, the specs and the tests.
 
+> 🎓 **In a class?** This step is part of **class 5 of 31**, with step 7. Open the [class 5 workspace](../docs/classes/class-05.md) for the day's plan and prompts. In class: instructions 1 and 2. At home: instructions 3 to 6, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 **Time:** about 5 hours, plus two sessions with your partner or expert.
 
 ## Learn first
@@ -24,7 +26,7 @@ Most early companies that fail between friends fail over things nobody wrote dow
 
 ## The trap to avoid
 
-Letting Claude write the expert's rules. A model can produce twenty plausible rules for any profession in a minute, and they will sound right. They are not your expert's rules, and your product's quality rests on the difference. Here the expert writes or approves every rule. Claude Code or Codex can play the domain expert to teach you the field, rehearse with you and turn notes into drafts, and if you are a builder with no expert yet, that is how you start; but a real professional corrects and signs every rule before your product relies on it.
+Letting Claude write the expert's rules. A model can produce twenty plausible rules for any profession in a minute, and they will sound right. They are not your expert's rules, and your product's quality rests on the difference. Here the expert writes or approves every rule. Claude Code (or Codex) can play the domain expert to teach you the field, rehearse with you and turn notes into drafts, and if you are a builder with no expert yet, that is how you start. Then you check each of its rules against a primary source yourself, and a qualified person signs every rule before a customer relies on it.
 
 ## What you will learn
 
@@ -70,11 +72,11 @@ Letting Claude write the expert's rules. A model can produce twenty plausible ru
 - [Step 7](../step-07-choose-your-vertical/)
 - Two sessions booked with your partner or expert
 
-## Build it with Claude Code or Codex
+## Build it with Claude Code (or Codex)
 
 > 🧭 **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Claude asks and drafts; the founders decide.
 
-> 🦄 **One human and AI: the three roles Claude Code or Codex plays in this step.** As your **co-founder**, it acts as a neutral third founder when you and your partner disagree. As your **developer**, it has no code to write yet. As your **domain expert**, it stands in for the missing half of the pair: the expert's side if you are a builder, teaching and drafting rules for a real professional to correct and sign. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
+> 🦄 **One human and AI: the three roles Claude Code (or Codex) plays in this step.** As your **co-founder**, it acts as a neutral third founder when you and your partner disagree. As your **developer**, it has no code to write yet. As your **domain expert**, it stands in for the missing half of the pair: the expert's side if you are a builder, teaching and drafting rules for a real professional to correct and sign, or, until you find one, for you to verify against primary sources. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
 
 **1. Start a new session for this step.** Open your local `learn-ai-native-startup` folder in Claude Code (the **Code** tab of Claude Desktop) or in Codex (the Codex app), start a new session for step 8, and write your "Done when" sentence at the top of `step-08-the-founding-pair/NOTES.md`.
 
@@ -96,11 +98,13 @@ If venture/ksor/ doesn't exist yet, create it with npx @panaversity/ksor@latest 
 
 Take the drafts back to the expert. They correct, add and approve each rule; only then is its approval recorded (by the expert, or by you on their written say-so, noted in `NOTES.md`). Run `ksor build` again and watch the admitted count rise to twenty.
 
-*No expert yet?* Ask Claude Code or Codex to play one first, so you learn the field and arrive at your first expert session with good questions:
+*No human expert yet?* Don't stall: interview your AI as the expert, verify it, and keep looking for a person ([the four rules](../docs/one-person-unicorn.md#no-human-expert-yet-interview-ai-as-your-domain-expert)). Start by learning the field, so you can ask good questions:
 
 ```text
-Play the domain expert for our venture: an experienced professional in our field. Walk me through one real-looking case of the work from start to finish, explaining each decision you make and why. Then list ten rules you would apply, each marked "draft: a qualified professional must confirm", and the five questions I should ask a real expert to check them. Don't write anything to venture/ksor/.
+Play the domain expert for our venture: an experienced professional in our field. Walk me through one real-looking case of the work from start to finish, explaining each decision you make and why. Then list ten rules you would apply, each with the exact primary source it rests on (the law or regulation and its section, the regulator's guidance, the professional standard, or the official documentation) and marked "draft: verify against [source]". Say plainly where a rule is your judgment rather than a source, or differs by country. Don't write anything to venture/ksor/.
 ```
+
+Then build your twenty rules the same way as with a person, with three changes. In `.ksor/governance.yaml` the approval authority for `knowledge/rules/` is your own role (`human:founder`) until an expert joins. Before you approve a rule, open its source yourself and check that it says what the rule says; rewrite or drop the rule if it doesn't. And each approval's note reads **"AI expert, verified against [source]"**, with your role as the person who checked it. Your AI still never records an approval. When a qualified person joins, make their role the approval authority and have them re-approve the twenty.
 
 **4. Write the review contract.**
 
@@ -108,7 +112,9 @@ Play the domain expert for our venture: an experienced professional in our field
 From the expert's approved rules in venture/ksor/, draft venture/docs/review-contract.md, version 1: what a reviewer checks in each piece of the worker's output, which checks are pass-or-fail and which are judgment, what the reviewer signs, and what happens when they reject the work. Keep it to one page. The expert will edit and sign it.
 ```
 
-**5. Talk it through with your co-founder.** Settle how you will decide together. Claude Code or Codex is your co-founder: it asks, challenges and proposes, and you decide.
+With no expert yet, you sign version 1 as the founder, and it says plainly who must sign before a customer relies on the worker's output: your expert once you find one, a paid review by a qualified professional, or the customer's own professional at your first pilot.
+
+**5. Talk it through with your co-founder.** Settle how you will decide together. Claude Code (or Codex) is your co-founder: it asks, challenges and proposes, and you decide.
 
 ```text
 Act as a neutral third co-founder for my partner and me. Ask each of us what we expect to decide alone, what we must decide together, and what happens when we disagree. Point out where our answers differ, and help us write the agreement. Ask one question at a time, say plainly when you disagree, and don't change any files unless I ask you to. Record any decision we make in venture/docs/decision-log.md.
@@ -118,9 +124,117 @@ Act as a neutral third co-founder for my partner and me. Ask each of us what we 
 
 ## Testing targets
 
-- Twenty rules, each with an example and a source, approved by the expert
-- `ksor build` admits all twenty, admits nothing still in draft, and refuses an approval from anyone but the expert's role
-- A review contract the expert has signed (a signature line with a date and role, no personal details)
+- Twenty rules, each with an example and a source, approved by the expert (or, with no expert yet, by you, each marked "AI expert, verified against [source]" after you checked that source)
+- `ksor build` admits all twenty, admits nothing still in draft, and refuses an approval from anyone but the approving role (the expert's, or yours until an expert joins)
+- A review contract the expert has signed (a signature line with a date and role, no personal details), or, with no expert yet, one you signed that names who must sign before a customer relies on it
+
+## Practice questions
+
+> 📝 **Practice in the PCSF-F style.** Ten questions written like the exam's: most are short scenarios about another startup at a moment of decision, and some show an exhibit, ask for a calculation or ask for the right order. Each says how many answers to choose. Answer each on your own first, in under two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this academy, not taken from the exam, and they aren't graded. Record your score and the domains of your misses in `NOTES.md` ([step 52](../step-52-know-the-exam/) brings the scores together), and for every miss re-read the section the answer names. The [PCSF-F exam guide](../docs/pcsf-f-exam-guide.md) explains the domains. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 8` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step. In a class, practice questions are home work.
+
+**1.** A founding pair is an accountant and an AI builder. They disagree about whether the worker may post an unusual journal entry without review. Who should decide, and how? *Choose one.*
+
+- **A.** The builder decides: the builder controls the code that would let the entry post
+- **B.** Whoever has more years in the field decides, and the other partner records the reasons
+- **C.** They ask the first pilot customer which way to go; the customer bears the risk
+- **D.** The accountant decides; rules of the work are the expert's, as their agreement says
+
+**2.** A solo builder with no accountant asks their coding agent to write twenty bookkeeping rules for their worker. What is the right way to use them? *Choose one.*
+
+- **A.** Have the agent check its rules against three textbooks, then use them in the product
+- **B.** Use them in the product: the agent was trained on many accounting texts
+- **C.** Use them as a draft to learn from; a qualified accountant corrects and approves each one first
+- **D.** Use them only for customers who agree in writing that their books will be kept by an AI without review
+
+**3.** A startup keeps its expert's rules in an approved knowledge record. A new rule the expert is still considering sits in it as a draft. What should the worker see? *Choose one.*
+
+- **A.** Only approved rules; the draft reaches the worker after the expert approves and admits it
+- **B.** The draft, but only for jobs where the expert is on hand to review the result
+- **C.** The approved rule, with the draft added as a comment so the worker knows what is coming
+- **D.** Both, with the draft marked as provisional, so that the worker can use it carefully until it is approved
+
+**4.** Which TWO belong in an expert rule captured for the worker? *Choose two.*
+
+- **A.** A note on which competitor uses a similar rule, so the startup can show its rules are standard
+- **B.** An example of the rule applied to a real case, showing what the worker should do
+- **C.** The source the rule rests on, such as a regulation, a policy or the expert's documented practice
+- **D.** The model's confidence that the rule is correct, written as a percentage next to the rule
+
+**5.** A review contract for a worker that drafts tax filings should say what? *Choose one.*
+
+- **A.** What a person checks in each filing, who checks it, and what they sign before it reaches the customer
+- **B.** Which model the worker uses, so that the reviewer knows how much to trust each filing that it produces
+- **C.** The error rate the startup will accept, measured each month against the expert's checks
+- **D.** How fast the worker must finish each filing, so customers know when to expect their results
+
+**6.** A builder and an accountant found a company that will piggyback on accounting systems. Under the PPP strategy, what does the accountant's judgment become? *Choose one.*
+
+- **A.** Nothing the product holds itself; the vendors' systems already hold the rules
+- **B.** The knowledge the expert-in-the-middle works by, captured as approved rules, and part of the moat
+- **C.** Training data for the vendor's own AI features, shared under the marketplace's terms
+- **D.** A one-time setup of each customer's account, after which the vendor's rules take over
+
+**7.** Exhibit: two entries in a startup's knowledge record.
+
+| Document | Version | Status |
+| --- | --- | --- |
+| expense-rules | 3 | approved by expert, admitted |
+| expense-rules | 4 | draft |
+
+A worker's answer cites "expense-rules, version 4". What does this show? *Choose one.*
+
+- **A.** The worker is up to date: it cites the newest version of the rules in the knowledge record
+- **B.** The expert must approve version 4 immediately, so that the worker's answer becomes correct after the fact
+- **C.** The record is working; the worker cited a version, so the answer can be traced
+- **D.** A draft reached the worker, which the record's design should prevent; the citation should be to version 3
+
+**8.** A builder joins an expert who has run a bookkeeping practice for fifteen years. How should the builder capture the expert's judgment most efficiently? *Choose one.*
+
+- **A.** Walk through real past cases with the expert, asking what they decided and why, and write rules from them
+- **B.** Record the expert's working day on video, and have the agent extract the rules from the recording
+- **C.** Have the agent draft rules from the field's textbooks, and the expert tick the acceptable ones
+- **D.** Ask the expert to write down every rule they know in one long document before any building starts
+
+**9.** A solo founder with no partner is about to run a pilot in which customers will rely on the worker's rules. What does the academy require, in place of a partner, before the pilot starts? *Choose one.*
+
+- **A.** A coding agent that plays the expert, with an online forum of professionals checking its rules
+- **B.** A committed expert: a professional who agrees to write or approve the rules and sign the review contract
+- **C.** Customer reviews of competitors, which show what experts in the field consider correct work
+- **D.** A paid online course in the field, completed by the founder before building the product
+
+**10.** Why does a startup keep its expert's rules in a governed record with versions, rather than in the worker's prompt? *Choose one.*
+
+- **A.** So the rules can be shared with customers, who see exactly what the worker follows
+- **B.** So that the prompt stays short, and the worker looks rules up only when it needs them
+- **C.** So the model can update a rule itself when a job shows that the rule was wrong
+- **D.** So each rule's approval, version and source are known, and a change is reviewed before release
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. D.** The founding pair splits ownership: the expert owns the rules of the work and the builder owns the stack. (A) controlling the code isn't owning the rule; the expert's rules govern the work; (B) seniority isn't the rule; the written agreement gives the rules of the work to the expert; (C) the customer's view is input, but the rules of the work belong to the expert, as the agreement says. *Domain 2, Idea Validation and Customer Discovery (2.2 The Founding Pair and the Expert's Judgment).* Re-read: [Key concepts](#key-concepts)
+
+**2. C.** The AI's domain knowledge is a draft; a qualified professional signs what customers rely on. (A) checking against texts still isn't a qualified person signing; plausible isn't approved; (B) plausible isn't approved, and the product's quality rests on the difference; (D) a waiver doesn't make the rules right, and customers still rely on them. *Domain 2, Idea Validation and Customer Discovery (2.2 The Founding Pair and the Expert's Judgment).* Re-read: [Key concepts](#key-concepts)
+
+**3. A.** Only admitted, approved documents reach the worker; a draft is never admitted. (B) a draft still changes the worker's behaviour before approval; only admitted rules reach it; (C) a comment in context still shapes the answer; the draft isn't admitted; (D) provisional rules still change the worker's behaviour before anyone approved them. *Domain 4, Building Universal AI Applications (4.6 The Three Governed Records).* Re-read: [Key concepts](#key-concepts)
+
+**4. B, C.** Examples show how the expert applies the rule, which a bare statement can't. A source lets anyone check where the rule comes from and when it changes. (A) competitors' rules aren't this expert's judgment or its source; (D) model confidence isn't evidence that the expert's rule is right. *Domain 2, Idea Validation and Customer Discovery (2.2 The Founding Pair and the Expert's Judgment).* Re-read: [Key concepts](#key-concepts)
+
+**5. A.** A review contract is the agreed checks, the reviewer and the sign-off before output goes to a customer. (B) the reviewer checks the output against agreed checks whatever the model; (C) a target is useful, but the contract says who checks what and signs before a filing goes out; (D) turnaround is a service level, not the review contract. *Domain 2, Idea Validation and Customer Discovery (2.2 The Founding Pair and the Expert's Judgment).* Re-read: [Key concepts](#key-concepts)
+
+**6. B.** The expert's judgment is what the worker brings into the customer's systems. (A) the systems hold records, not the expert's judgment; (C) the startup keeps its knowledge; nothing in PPP hands it to the vendor; (D) the expert's judgment is applied on every job, not once at setup. *Domain 3, Market Entry and Defensibility (3.1 Market Entry with the PPP Strategy).* Re-read: [Key concepts](#key-concepts)
+
+**7. D.** Only admitted versions reach the worker; citing a draft means the wall between draft and approved failed. (A) newest isn't approved; version 4 hasn't been admitted; (B) approving after the fact rewards the leak; the fix is in the pipeline; (C) a traceable citation shows the leak, it doesn't excuse it; a draft reached the worker. *Domain 4, Building Universal AI Applications (4.6 The Three Governed Records).* Re-read: [Key concepts](#key-concepts)
+
+**8. A.** Real cases bring out the rules the expert actually applies, with examples attached. (B) without the expert explaining decisions, the agent guesses at the reasons; (C) ticking plausible rules at a glance isn't the expert's own judgment; (D) experts struggle to list tacit rules from memory; cases draw them out. *Domain 2, Idea Validation and Customer Discovery (2.2 The Founding Pair and the Expert's Judgment).* Re-read: [Key concepts](#key-concepts)
+
+**9. B.** Before customers rely on the rules, a qualified person must own them and sign: for a solo founder, a committed expert (an AI expert verified against primary sources is enough to build and test, not to stand behind a customer's work). (A) the agent can draft and the forum can comment, but nobody is committed to sign; (C) reviews show complaints, not a professional's approved rules; (D) a course teaches the founder but doesn't give a qualified person who signs. *Domain 2, Idea Validation and Customer Discovery (2.2 The Founding Pair and the Expert's Judgment).* Re-read: [Key concepts](#key-concepts)
+
+**10. D.** A governed record tracks approval and versions so answers can cite the exact rule relied on. (A) sharing may help, but the reason is approval, versions and citations; (B) a short prompt is a side benefit; governance, versions and citations are the reason; (C) the model never changes an approved rule; changes go through the expert's review. *Domain 4, Building Universal AI Applications (4.6 The Three Governed Records).* Re-read: [Key concepts](#key-concepts)
+
+</details>
 
 ## Submission checklist
 
@@ -131,9 +245,11 @@ Submit through your **fork**, following [SUBMITTING.md](../SUBMITTING.md). ⛔ D
 - [ ] No secrets, no real person's personal details and no customer data are committed
 - [ ] `founders.md` says who owns what, how you decide, how you settle disagreements and the time each gives
 - [ ] `venture/ksor/` holds twenty rules, each with an anonymized example and a source, and `ksor build` admits all twenty
-- [ ] The expert, not Claude, wrote or approved every rule (Claude never records an approval), and `NOTES.md` says how
-- [ ] `review-contract.md` is signed by the expert (a solo learner's committed expert signs it)
+- [ ] A person, not Claude, approved every rule (Claude never records an approval): the expert, or, with no expert yet, you after checking each rule's primary source, noted "AI expert, verified against [source]"; `NOTES.md` says how
+- [ ] `review-contract.md` is signed by the expert (a solo learner's committed expert signs it), or, with no expert yet, by you, naming who must sign before a customer relies on the worker's output
 - [ ] `NOTES.md` starts with your "Done when" sentence, and records what you did, your Gilsdorf grades with their evidence, and what you would do differently
+- [ ] **Practice questions:** your score out of ten and the domains of any misses are in `NOTES.md`, from answering the ten questions on your own before opening the answers
+- [ ] **Decision log:** this step's main decision is in `venture/docs/decision-log.md`, with the options you weighed and who decided it; the step's main decision is yours, made before your AI argued the other side
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Tagged `step-08-done` and pushed
 

@@ -4,11 +4,13 @@ An Agent Skill is a folder with a `SKILL.md` file (and any scripts or references
 
 > 🚀 **For your venture:** your expert's judgment is the most valuable thing your company owns, and today it lives in one person's head. A skill is the first place it goes on paper. For Ledger Desk: how your accountant decides whether a transaction is a business expense or the owner's personal spending.
 
+> 🎓 **In a class?** This step is part of **class 3 of 31**, with step 5. Open the [class 3 workspace](../docs/classes/class-03.md) for the day's plan and prompts. In class: instructions 1 to 3. At home: instructions 4 to 7, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 **Time:** about 4 hours, plus an hour with your expert.
 
 ## Learn first
 
-Skills are half of the academy's distribution strategy: this step and step 38 practise Chapter 16, part of the first part of Part III of the book, [Chapters 12 to 20](https://agentfactory.panaversity.org/building-ai-workers/overview/), which teaches MCP and skills in depth.
+Skills are half of the academy's distribution strategy: this step and step 39 practise Chapter 16, part of the first part of Part III of the book, [Chapters 12 to 20](https://agentfactory.panaversity.org/building-ai-workers/overview/), which teaches MCP and skills in depth.
 
 - [16.1 From a prompt you repeat to a skill](https://agentfactory.panaversity.org/building-ai-workers/skills-and-plugins/from-a-prompt-to-a-skill/). When a prompt you keep pasting should become a skill.
 - [16.2 Choosing the right piece](https://agentfactory.panaversity.org/building-ai-workers/skills-and-plugins/choosing-the-right-piece/). A skill, a command, a subagent, a connector or a plugin: which fits which job.
@@ -23,7 +25,7 @@ Skills are half of the academy's distribution strategy: this step and step 38 pr
 
 ## Why this step matters
 
-Skills come back four times in this academy: here, inside your product's worker, shipped to customers over MCP (step 38), and as the heart of your moat (step 44). A founder who can write a skill that Claude picks at the right moment, and does the same way each time, can package expertise. That is what an AI-native services company sells.
+Skills come back four times in this academy: here, inside your product's worker, shipped to customers over MCP (step 39), and as the heart of your moat (step 45). A founder who can write a skill that Claude picks at the right moment, and does the same way each time, can package expertise. That is what an AI-native services company sells.
 
 ## Why this technology for a startup: Agent Skills
 
@@ -70,13 +72,13 @@ Each has a `TESTS.md`: three real inputs (anonymized), what the skill should do 
 ## Prerequisites
 
 - [Step 3](../step-03-code-you-can-direct/)
-- An hour with your expert, booked (or, if you are the expert, an hour set aside to write down your own method)
+- An hour with your expert, booked (or, if you are the expert, an hour set aside to write down your own method; or, if you can't find an expert yet, an hour to interview your AI as one, with the primary sources of your field to hand)
 
-## Build it with Claude Code or Codex
+## Build it with Claude Code (or Codex)
 
 > 🧭 **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** A skill is a four-part brief that Claude keeps and reuses.
 
-> 🦄 **One human and AI: the three roles Claude Code or Codex plays in this step.** As your **co-founder**, it asks which judgment is worth turning into a skill. As your **developer**, it writes and tests both skills. As your **domain expert**, it explains your field's method step by step, so you can capture it with your expert. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
+> 🦄 **One human and AI: the three roles Claude Code (or Codex) plays in this step.** As your **co-founder**, it asks which judgment is worth turning into a skill. As your **developer**, it writes and tests both skills. As your **domain expert**, it explains your field's method step by step, so you can capture it with your expert. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
 
 **1. Start a new session for this step.** Open your local `learn-ai-native-startup` folder in Claude Code (the **Code** tab of Claude Desktop) or in Codex (the Codex app), start a new session for step 4, and write your "Done when" sentence at the top of `step-04-agent-skills/NOTES.md`.
 
@@ -98,6 +100,14 @@ Here are my rough notes from an hour with our expert on [the decision]: [paste].
 
 Then take the draft back to your expert, and change what they correct. The expert, not Claude, approves every rule.
 
+*No human expert yet?* Interview your AI as the expert instead, then check its rules yourself against primary sources ([the four rules](../docs/one-person-unicorn.md#no-human-expert-yet-interview-ai-as-your-domain-expert)):
+
+```text
+Play an experienced professional in our field, and let me interview you about [the decision]. Walk me through five real-looking cases, one at a time: what you decide, why, and the exact primary source each rule rests on (the law or regulation and its section, the regulator's guidance, the professional standard, or the official documentation). Say plainly when a rule is your judgment rather than a source, or when it differs by country. Then draft venture/skills/[skill-name]/SKILL.md with each rule marked "draft: verify against [source]". Don't mark any rule verified; I will check each source myself.
+```
+
+Open each source yourself. For each rule it supports, change the mark to **"AI expert, verified against [source]"**; rewrite or drop each rule it doesn't. Your expert, when you find one, still checks the skill.
+
 **4. Test both skills.**
 
 ```text
@@ -106,7 +116,7 @@ Help me write TESTS.md for each skill in venture/skills/: three real, anonymized
 
 **5. Fix the description.** For the input where the skill was missed or misused, rewrite the description, and run the tests again until all four behave.
 
-**6. Talk it through with your co-founder.** Draw out your expert's judgment. Claude Code or Codex is your co-founder: it asks, challenges and proposes, and you decide.
+**6. Talk it through with your co-founder.** Draw out your expert's judgment. Claude Code (or Codex) is your co-founder: it asks, challenges and proposes, and you decide.
 
 ```text
 Interview me (or my expert, if they are with me) about how the work is really done: what they check first, what makes them stop, and what a beginner gets wrong. Then tell me which rule in the expert skill still sounds generic, and the question that would make it specific. Ask one question at a time, say plainly when you disagree, and don't change any files unless I ask you to. Record any decision we make in venture/docs/decision-log.md.
@@ -117,7 +127,124 @@ Interview me (or my expert, if they are with me) about how the work is really do
 ## Testing targets
 
 - Each skill loads for its three inputs and not for the look-alike request
-- The expert has checked and approved every rule in the expert skill
+- The expert has checked and approved every rule in the expert skill (or, with no expert yet, you have verified every rule against a primary source and marked it "AI expert, verified against [source]")
+
+## Practice questions
+
+> 📝 **Practice in the PCSF-F style.** Eleven questions written like the exam's: most are short scenarios about another startup at a moment of decision, and some show an exhibit, ask for a calculation or ask for the right order. Each says how many answers to choose. Answer each on your own first, in under two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this academy, not taken from the exam, and they aren't graded. Record your score and the domains of your misses in `NOTES.md` ([step 52](../step-52-know-the-exam/) brings the scores together), and for every miss re-read the section the answer names. The [PCSF-F exam guide](../docs/pcsf-f-exam-guide.md) explains the domains. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 4` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step. In a class, practice questions are home work.
+
+**1.** A founder writes a skill for drafting customer apology emails. Claude Code (or Codex) never uses it, even when asked to "write a sorry note to a customer". What is the most likely problem? *Choose one.*
+
+- **A.** The skill's name is too generic, so the agent confuses it with its own built-in writing ability
+- **B.** The skill's instructions are too short, so the agent decides that they aren't worth loading for a real request
+- **C.** The skill has no example emails in it, so the agent can't tell that it is for writing emails
+- **D.** The skill's description doesn't say when to use it in the words a request would use, so the agent never loads it
+
+**2.** A founder has a 40-page procedure for preparing a client's quarterly report. It is needed only a few times a quarter. Where should it live? *Choose one.*
+
+- **A.** In a long message the founder pastes at the start of every session that might involve a quarterly report
+- **B.** In a skill, so the agent reads its one-line description every session and loads the full procedure only when needed
+- **C.** In a fine-tuned model trained on the procedure, so that the agent knows it without reading anything at all
+- **D.** In the standing instructions file, so the agent has the whole procedure in every session
+
+**3.** A teammate finds a popular third-party skill that "makes the agent faster at database work" and wants to install it in the company's repository. What should the founder do first? *Choose one.*
+
+- **A.** Ask the agent whether the skill is safe: the agent can read the skill faster than any person could
+- **B.** Install it, and review the skill only if the agent starts behaving oddly with the database
+- **C.** Read the skill's files, including any scripts it runs, before installing it in the repository
+- **D.** Install it from the author's official repository, which is safer than copying it from a forum
+
+**4.** A founder needs the agent to do three things. Which TWO are better served by something other than a skill? *Choose two.*
+
+- **A.** Block every commit that contains a secret, whatever the agent intends
+- **B.** Read the customer's live order data from the company's database during a session
+- **C.** Follow the expert's method for classifying expenses whenever an expense needs a category
+- **D.** Draft a customer-ready summary in the house style whenever the founder asks for one
+
+**5.** A founder interviews an accountant to write a skill that decides whether a purchase is a business or personal expense. Which content makes the skill most useful? *Choose one.*
+
+- **A.** A list of the 500 most common purchases, each with the category the accountant chose for it
+- **B.** A general summary of accounting principles from a textbook, so that the skill covers every possible case
+- **C.** The accountant's rules, each with a real example and source, and when the accountant would ask first
+- **D.** The accountant's verdicts on last year's 200 hardest purchases, for the agent to copy
+
+**6.** Exhibit: a skill's frontmatter.
+
+```
+name: reports
+description: Helps with reports.
+```
+
+The agent loads this skill for invoices, emails and meeting notes, and makes a mess of them. What is the best fix? *Choose one.*
+
+- **A.** Add keywords to the description, such as report, summary and notes, to help it match requests
+- **B.** Delete the skill and paste the report instructions into the standing instructions file for every session
+- **C.** Add more instructions to the body of the skill telling the agent to ignore it for invoices and emails
+- **D.** Rewrite the description to say exactly which reports it is for and when to use it, and when not to
+
+**7.** A founder keeps skills for the whole team in the company's repository rather than on their own laptop. What is the main benefit? *Choose one.*
+
+- **A.** They are versioned with the code, reviewed like code, and used the same way by every agent
+- **B.** Skills in the repository load in every session, so the agent never forgets the method
+- **C.** Skills in the repository are backed up with it, so a lost laptop doesn't lose the procedures
+- **D.** Repository skills override each teammate's personal skills, so everyone works the same way
+
+**8.** A founder writes a skill from interviewing their expert. Put these in the best order: (1) fix the description where the agent misused the skill; (2) test the skill on real inputs and watch when the agent uses it; (3) have the expert check the rules and examples; (4) write the skill's rules, examples and description. *Choose one.*
+
+- **A.** 4, 1, 2, 3
+- **B.** 3, 4, 1, 2
+- **C.** 4, 3, 2, 1
+- **D.** 2, 4, 3, 1
+
+**9.** A founder notices that their always-on standing instructions file has grown to 900 lines, and the agent now misses details in tasks. What is the best change? *Choose one.*
+
+- **A.** Ask the agent to read the whole file more carefully at the start of every task
+- **B.** Ask the agent to summarize the 900 lines into 100 and replace the file with its summary at once
+- **C.** Move the whole file into a single skill, so that it is only loaded when the agent decides that it needs it
+- **D.** Keep only rules every session needs in the instructions file, and move task-specific procedures into skills
+
+**10.** Why do the academy and its sources describe skills as a way an AI-native company protects its know-how? *Choose one.*
+
+- **A.** They keep procedures out of the model's training data, so no model provider can learn them
+- **B.** They turn an expert's judgment, otherwise in one person's head, into versioned files every agent follows
+- **C.** They make the company's agent faster than a competitor's agent, which is what keeps customers loyal to it
+- **D.** They let the company license its method to other startups through a skills marketplace
+
+**11.** A founder tests a new invoice-chasing skill on three real inputs, and it handles all three well. Why does the academy also ask for one request that should not trigger it? *Choose one.*
+
+- **A.** To check the skill's body still works when an input is empty or badly formatted
+- **B.** To prove the agent can't read the skill's files unless the founder names them
+- **C.** To measure how many tokens the skill adds to every conversation in the repository
+- **D.** To catch a description so broad that the skill loads for work it wasn't written for
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all eleven</summary>
+
+**1. D.** The agent reads only the description to decide whether to load a skill; most skill failures are description failures. (A) the name matters less than the description, which is what the agent reads to decide; (B) the agent never reads the instructions until it decides to load, which depends on the description; (C) examples sit in the body, which the agent reads only after it decides to load; that decision rests on the description. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**2. B.** Progressive disclosure keeps the long procedure out of context until a task needs it. (A) pasting is manual, unversioned and easy to forget; (C) fine-tuning is slow, costly and locked to one model; a skill is versioned and easy to change; (D) always-loaded instructions crowd every unrelated session with 40 pages. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**3. C.** Installing a skill is a trust decision: its author gets a say in what the agent does, so the founder reads it first. (A) the agent can help read it, but the trust decision is the founder's, after reading it; (B) by the time the behaviour looks odd, its scripts may already have run; (D) the source matters, but even an official copy can run scripts the company can't accept; read it first. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**4. A, B.** A check that must always run belongs in a hook or an automated check, not in a skill the agent may or may not load. Live data is reached through a connector or tool, such as an MCP server, not written into a skill. (C) capturing an expert's method is a classic use of a skill; (D) a repeatable procedure with a house style is exactly what a skill is for. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**5. C.** An expert skill is the professional's method on paper: rules, examples, sources and the limits of each rule. (A) a lookup list breaks on the first purchase not on it; rules with examples generalize; (B) general principles aren't this expert's method, and the skill would decide differently from the accountant; (D) past verdicts without the reasons behind them don't tell the agent how to decide a new case. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**6. D.** A vague description makes the agent load the skill for anything report-like; a precise one decides when it applies. (A) more generic keywords make it match even more requests; the description must say which reports, and when not to use it; (B) that loads them into every session, including the ones that aren't about reports; (C) the body is read only after loading; the loading decision is made on the description. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**7. A.** Skills in the repository travel with it, change through review, and keep every agent working the same way. (B) skills load when their description matches a task, wherever they sit; the benefit is shared, reviewed, versioned know-how; (C) backup is a side effect; the main benefit is that every teammate's agent uses the same reviewed version; (D) they don't override personal skills; the benefit is one reviewed, versioned copy every agent uses. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**8. C.** Draft the skill, have the expert check its rules, test it on real inputs, then fix where the agent misused it. (A) the description can't be fixed for misuse that testing hasn't found yet; (B) the expert can't check rules that haven't been written yet; (D) a skill can't be tested on real inputs before it exists. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**9. D.** Standing instructions load every session; moving task procedures into skills frees context for the task itself. (A) a request can't make 900 lines of always-loaded context less crowded; (B) a summary written without review can drop the rules that matter most; (C) rules every session needs, such as never committing, must not depend on a loading decision. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**10. B.** A skill writes the method down, so it survives a person leaving and is applied the same way each time. (A) skills don't change what a provider trains on; their value is capturing and applying the method; (C) speed isn't the point; consistent, captured judgment is; (D) licensing is possible, but the protection comes from capturing judgment that would otherwise leave with a person. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [Key concepts](#key-concepts)
+
+**11. D.** A skill loads when its description matches a request, so one that matches too much is as much a fault as one that matches too little. (A) that tests the body on bad input, not when the skill loads; (B) the agent finds skills in their folders without being told; (C) only the description is read until the skill is chosen, so cost isn't what this test measures. *Domain 4, Building Universal AI Applications (4.2 How AI Workers, Skills and MCP Work).* Re-read: [What you will build](#what-you-will-build)
+
+</details>
 
 ## Submission checklist
 
@@ -127,10 +254,12 @@ Submit through your **fork**, following [SUBMITTING.md](../SUBMITTING.md). ⛔ D
 - [ ] This step's work is committed in `venture/`, with your notes in `step-04-agent-skills/NOTES.md`
 - [ ] No secrets, no real person's personal details and no customer data are committed
 - [ ] `venture/skills/` has a founder skill and an expert skill, each with a `SKILL.md` and a `TESTS.md`
-- [ ] Every rule in the expert skill has an example and a source, and `NOTES.md` says the expert approved them
+- [ ] Every rule in the expert skill has an example and a source, and `NOTES.md` says the expert approved them (or, with no expert yet, each rule is marked "AI expert, verified against [source]" after you checked that source yourself)
 - [ ] `TESTS.md` records one input where a skill was missed or misused, and the description you rewrote so Claude picks it at the right time
 - [ ] No real name, company name or contact detail appears in any skill or test input
 - [ ] `NOTES.md` starts with your "Done when" sentence, and records what you did, your Gilsdorf grades with their evidence, and what you would do differently
+- [ ] **Practice questions:** your score out of ten and the domains of any misses are in `NOTES.md`, from answering the ten questions on your own before opening the answers
+- [ ] **Decision log:** any decision this step asked of you is in `venture/docs/decision-log.md`, with the options you weighed and who decided it, and the main one is yours
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Tagged `step-04-done` and pushed
 

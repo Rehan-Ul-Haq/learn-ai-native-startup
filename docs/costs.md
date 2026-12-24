@@ -6,10 +6,10 @@ Unlike the other Panaversity bootcamps, this one costs real money once real user
 
 Before the first deploy or the first model call:
 
-- **Model provider:** a workspace or project for your company with a **monthly spending limit**, and a key that lives only in `.env`, `.dev.vars` and Wrangler secrets (step 2).
+- **Model provider:** a workspace or project for your company with a **monthly spending limit**, and a key that lives only in `.env`, `.dev.vars` and Worker secrets (step 2).
 - **Cloudflare:** a **billing notification** (step 5).
 - **Neon:** know your plan's limits for compute and storage, and turn on any spending notification your plan offers (step 5).
-- **Stripe:** **test mode** until step 36 is reviewed.
+- **Stripe:** **test mode** until step 37 is reviewed.
 - **A monthly budget** for the company, written in Step 00.
 
 ## What you pay for, and when
@@ -24,11 +24,13 @@ Before the first deploy or the first model call:
 | Neon serverless Postgres | 5 | Compute time and storage, per branch | Free tier while building; a paid plan once production has real customers |
 | ksor, your approved knowledge record | 8 | Nothing: it is open source and runs on your machine and in CI. `ksor serve` for your coding agent needs a Postgres database and an embedding key, both on free tiers | Free |
 | A domain | 26 | Registration | A small yearly fee |
-| Workers AI embeddings (`bge-m3`) | 31 | Text embedded per document | A daily free allowance covers most of the build |
-| Eval runs through the Claude API | 33 | Requests in the eval set, runs per week | Cents to a few dollars a run; step 33 asks Claude to estimate it first |
-| Stripe | 36 | A percentage of each payment once live | Nothing in test mode |
-| Load test | 34 | Model calls at ten times pilot volume | Estimate it first; step 34 asks Claude to, and to cap it |
+| A Cloudflare Container for the privacy filter | 31 | Instance size and the time it runs; it sleeps when idle | Needs the Workers Paid plan, whose included usage may cover a pilot's volume; on the free plan, run the filter on your own computer while building |
+| Workers AI embeddings (`bge-m3`) | 32 | Text embedded per document | A daily free allowance covers most of the build |
+| Eval runs through the Claude API | 34 | Requests in the eval set, runs per week | Cents to a few dollars a run; step 34 asks Claude to estimate it first |
+| Stripe | 37 | A percentage of each payment once live | Nothing in test mode |
+| Load test | 35 | Model calls at ten times pilot volume | Estimate it first; step 35 asks Claude to, and to cap it |
 | Your time and your expert's | Throughout | Review minutes per job | Usually the biggest line in your contribution statement ([37.3](https://agentfactory.panaversity.org/affordable-self-improving-ai-workers/the-economics-of-digital-ftes/the-biggest-line-is-people/)) |
+| PCSF-F exam | Step 54 | The exam fee Panaversity publishes with each sitting | Steps 52 to 54 themselves cost nothing: they deploy nothing and use no paid service |
 
 ## Keeping it small
 
@@ -45,7 +47,7 @@ Before the first deploy or the first model call:
 | The step 16 comparison worker | Once the foundation memo is committed and graded |
 | Short-lived Neon branches (tests, migrations, restore drills) | As soon as the test, migration or drill is done |
 | Unused model-provider keys | When you stop using them |
-| The load-test companies and their data | After step 34 is graded |
+| The load-test companies and their data | After step 35 is graded |
 
 Keep production and staging running while your steps are graded, and as long as you have customers. Never delete production data without following your own deletion process (step 30).
 
